@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 02:25:22",
+  "generated_at": "2026-12-01 09:43:35",
   "period_days": 7,
   "translation_available": true,
   "agencies": [
@@ -11,22 +11,22 @@
       "list_url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
       "items": [
         {
+          "title_en": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
+          "title_ko": "멜라니아 트럼프 여사가 위탁 보호에서 입양된 아동과 군인 자녀들을 백악관으로 초대했습니다.",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
+          "title_ko": "멜라니아 트럼프 영부인이 미국 독립을 주제로 한 백악관 크리스마스 장식 '아메리카 인 블룸'을 공개했습니다.",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-unveils-america-in-bloom-a-white-house-christmas-of-american-independence/",
+          "date": "2026-11-30"
+        },
+        {
           "title_en": "First Lady Melania Trump Secures Reunification of Nine Additional Children with their Families",
           "title_ko": "멜라니아 트럼프 여사가 9명의 아동을 추가로 가족과 재회시켰습니다.",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-secures-reunification-of-nine-additional-children-with-their-families/",
           "date": "2026-11-25"
-        },
-        {
-          "title_en": "Congressional Bills H.R. 1550, H.R. 4930, and H.R. 8552 Signed into Law",
-          "title_ko": "의회 법안 H.R. 1550, H.R. 4930, H.R. 8552가 법률로 제정됨",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/congressional-bills-h-r-1550-h-r-4930-and-h-r-8552-signed-into-law/",
-          "date": "2026-11-23"
-        },
-        {
-          "title_en": "First Lady Melania Trump Hails America’s Armed Forces",
-          "title_ko": "멜라니아 트럼프 영부인이 미국 군대를 치하하다",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-hails-americas-armed-forces/",
-          "date": "2026-11-23"
         }
       ],
       "note": ""
@@ -48,16 +48,10 @@
       "list_url": "https://home.treasury.gov/news/press-releases",
       "items": [
         {
-          "title_en": "Operation Economic Outcast Disrupts Iran’s Global Shadow Banking Networks",
-          "title_ko": "'경제적 낙오자' 작전으로 이란의 글로벌 섀도 뱅킹 네트워크 와해",
-          "url": "https://home.treasury.gov/news/press-releases/sb0699/",
-          "date": "2026-11-23"
-        },
-        {
-          "title_en": "Treasury Identifies Nearly $15 Billion in Potential Iranian Shadow Banking",
-          "title_ko": "미 재무부, 이란의 잠재적 섀도 뱅킹 규모를 약 150억 달러로 추정",
-          "url": "https://home.treasury.gov/news/press-releases/sb0698/",
-          "date": "2026-11-23"
+          "title_en": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
+          "title_ko": "브리핑: 베센트 장관과 영국 재무장관 존 힐리의 회담",
+          "url": "https://home.treasury.gov/news/press-releases/sb0700/",
+          "date": "2026-11-30"
         }
       ],
       "note": ""
@@ -70,8 +64,14 @@
       "list_url": "https://www.war.gov/News/Releases/",
       "items": [
         {
+          "title_en": "Medal of Honor Monday: Army Air Forces Maj. Richard Ira Bong",
+          "title_ko": "명예 훈장 월요일: 육군 항공대 리처드 아이라 봉(Richard Ira Bong) 소령",
+          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4604497/medal-of-honor-monday-army-air-forces-maj-richard-ira-bong/",
+          "date": "2026-11-30"
+        },
+        {
           "title_en": "A Promise Kept: Marine Corps Mustang Carves His Own Path",
-          "title_ko": "지켜진 약속: 해병대 머스탱이 스스로 길을 개척하다",
+          "title_ko": "지켜진 약속: 해병대가 스스로 개척한 길",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4660643/a-promise-kept-marine-corps-mustang-carves-his-own-path/",
           "date": "2026-11-27"
         },
@@ -86,12 +86,6 @@
           "title_ko": "혁명 전쟁 중 및 이후 진화한 군인 보상",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4600835/military-compensation-evolved-during-after-revolutionary-war/",
           "date": "2026-11-27"
-        },
-        {
-          "title_en": "Medal of Honor Monday: Army Col. Cecil Hamilton Bolton",
-          "title_ko": "명예 훈장 월요일: 세실 해밀턴 볼턴 육군 대령",
-          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4602973/medal-of-honor-monday-army-col-cecil-hamilton-bolton/",
-          "date": "2026-11-23"
         }
       ],
       "note": ""
@@ -104,6 +98,36 @@
       "list_url": "https://www.justice.gov/news",
       "items": [
         {
+          "title_en": "Two Kansas Men Convicted of Conspiracy and Holding Minor Girl in Involuntary Servitude Decades Ago",
+          "title_ko": "캔자스주 남성 2명, 수십 년 전 음모 및 미성년자 소녀 강제 노역 혐의로 유죄 판결",
+          "url": "https://www.justice.gov/opa/pr/two-kansas-men-convicted-conspiracy-and-holding-minor-girl-involuntary-servitude-decades-ago",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "Medical Device Company to Pay $53M to Resolve False Claims Act Allegations Relating to Improper Inducements",
+          "title_ko": "의료기기 회사, 부적절한 유인과 관련된 허위 청구 행위법(False Claims Act) 위반 혐의를 해결하기 위해 5,300만 달러를 지불하기로",
+          "url": "https://www.justice.gov/opa/pr/medical-device-company-pay-53m-resolve-false-claims-act-allegations-relating-improper",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "Fort Worth Court Bars Return Preparer From Preparing Returns During Pendency of Lawsuit",
+          "title_ko": "포트워스 법원이 소송 계류 중인 세금 신고서 작성자에게 세금 신고서 작성 금지 명령",
+          "url": "https://www.justice.gov/opa/pr/fort-worth-court-bars-return-preparer-preparing-returns-during-pendency-lawsuit",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "Florida Businessman Sentenced for Tax Evasion",
+          "title_ko": "탈세 혐의로 유죄 판결을 받은 플로리다주 사업가",
+          "url": "https://www.justice.gov/opa/pr/florida-businessman-sentenced-tax-evasion",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "DOJ Secures Agreement with the State of Alabama and the Alabama Department of Corrections to Resolve Violations of the Eighth Amendment of the U.S. Constitution",
+          "title_ko": "미 법무부, 미국 헌법 수정 제8조 위반 문제를 해결하기 위해 앨라배마주 및 앨라배마주 교정국과 합의 체결",
+          "url": "https://www.justice.gov/opa/pr/doj-secures-agreement-state-alabama-and-alabama-department-corrections-resolve-violations",
+          "date": "2026-11-30"
+        },
+        {
           "title_en": "Justice Department Clarifies Lawful Use of Drone Detection Technologies to Protect Americans from Emerging UAS Threats",
           "title_ko": "미국 법무부, 미국인을 신종 UAS 위협으로부터 보호하기 위한 드론 탐지 기술의 합법적 사용에 대해 명확히 밝혀",
           "url": "https://www.justice.gov/opa/pr/justice-department-clarifies-lawful-use-drone-detection-technologies-protect-americans",
@@ -111,7 +135,7 @@
         },
         {
           "title_en": "Los Angeles Man Sentenced to Over 24 Years in Prison for Sex Trafficking",
-          "title_ko": "로스앤젤레스 남성, 성매매 혐의로 24년 이상의 징역형 선고",
+          "title_ko": "로스앤젤레스 남성, 성매매 알선 혐의로 24년 이상의 징역형 선고",
           "url": "https://www.justice.gov/opa/pr/los-angeles-man-sentenced-over-24-years-prison-sex-trafficking-0",
           "date": "2026-11-25"
         },
@@ -123,13 +147,13 @@
         },
         {
           "title_en": "Justice Department Announces Largest-Ever Crackdown on Scammers, Targeting Over 800 Defendants to Protect Americans from Fraud",
-          "title_ko": "미 법무부, 미국인을 사기 행위로부터 보호하기 위해 800명 이상의 피고인을 대상으로 사상 최대 규모의 사기범 단속 발표",
+          "title_ko": "미국 법무부, 미국인을 사기 행위로부터 보호하기 위해 800명 이상의 피고인을 대상으로 사상 최대 규모의 사기범 단속 발표",
           "url": "https://www.justice.gov/opa/video/justice-department-announces-largest-ever-crackdown-scammers-targeting-over-800",
           "date": "2026-11-24"
         },
         {
           "title_en": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
-          "title_ko": "중국 IT 대기업 화웨이 및 자회사, 제재 위반, 사기, 영업 비밀 도용 음모, 자금 세탁 혐의로 유죄 판결",
+          "title_ko": "중국 IT 대기업 화웨이 및 자회사, 제재 위반, 사기, 영업 비밀 절도 공모, 자금 세탁 혐의로 유죄 판결",
           "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
           "date": "2026-11-24"
         },
@@ -144,36 +168,6 @@
           "title_ko": "중국 국적자 2명을 포함한 가족 4명이 5,500만 달러 규모의 메디케어 및 메디케이드 약국 사기 수법으로 기소됨",
           "url": "https://www.justice.gov/opa/pr/four-family-members-including-two-chinese-nationals-charged-55m-medicare-and-medicaid",
           "date": "2026-11-24"
-        },
-        {
-          "title_en": "Federal Grand Jury Returns Indictment Against Greensburg Man for Crop Insurance Fraud",
-          "title_ko": "연방 대배심, 그린스버그 남성에 대한 농작물 보험 사기 혐의 기소",
-          "url": "https://www.justice.gov/opa/pr/federal-grand-jury-returns-indictment-against-greensburg-man-crop-insurance-fraud",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "Russian National Pleads Guilty to Evading Economic Sanctions on Russia",
-          "title_ko": "러시아 국적자가 러시아에 대한 경제 제재를 회피한 혐의를 인정하다",
-          "url": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "Peruvian National Extradited for Overseeing a Transnational Scheme to Impersonate Government Officials and Defraud U.S. Consumers",
-          "title_ko": "정부 관계자를 사칭하고 미국 소비자들을 사기 행각의 대상으로 삼은 다국적 사기 조직을 총괄한 혐의로 페루 국적자가 미국으로 송환됨",
-          "url": "https://www.justice.gov/opa/pr/peruvian-national-extradited-overseeing-transnational-scheme-impersonate-government",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "Active-Duty U.S. Army Sergeant Pleads Guilty in Conspiracy to Gather and Transfer National Defense Information",
-          "title_ko": "현역 미 육군 하사, 국방 정보 수집 및 이전 음모 혐의로 유죄 인정",
-          "url": "https://www.justice.gov/opa/pr/active-duty-us-army-sergeant-pleads-guilty-conspiracy-gather-and-transfer-national-defense",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "Justice Department Announces Largest-Ever Crackdown on Scammers, Targeting Over 800 Defendants to Protect Americans from Fraud",
-          "title_ko": "미 법무부, 미국인을 사기 행위로부터 보호하기 위해 800명 이상의 피고인을 대상으로 사상 최대 규모의 사기범 단속 발표",
-          "url": "https://www.justice.gov/opa/pr/justice-department-announces-largest-ever-crackdown-scammers-targeting-over-800-defendants",
-          "date": "2026-11-24"
         }
       ],
       "note": ""
@@ -187,7 +181,7 @@
       "items": [
         {
           "title_en": "Bureau of Land Management-Led Investigation Uncovers Marijuana Processing Operation in Northern California, Seizes more than 117 Tons",
-          "title_ko": "미 국토관리국(Bureau of Land Management) 주도 수사에서 북부 캘리포니아의 마리화나 가공 작업장이 적발되고 117톤 이상의 마리화나가 압수됨",
+          "title_ko": "미 토지관리국 주도 수사로 캘리포니아 북부 마리화나 가공 시설 적발, 117톤 이상 압수",
           "url": "https://www.doi.gov/pressreleases/bureau-land-management-led-investigation-uncovers-marijuana-processing-operation",
           "date": "2026-11-24"
         }
@@ -254,8 +248,15 @@
       "name_en": "Department of Energy",
       "color": "#b8860b",
       "list_url": "https://www.energy.gov/news",
-      "items": [],
-      "note": "최근 7일간 새 보도자료를 찾지 못했거나 사이트 구조 변경으로 수집에 실패했습니다."
+      "items": [
+        {
+          "title_en": "FACT SHEET: Delivering on President Trump's Promise to Unleash Prosperity and Security for the United States and Venezuela",
+          "title_ko": "팩트 시트: 미국과 베네수엘라의 번영과 안보를 위한 트럼프 대통령의 약속 이행",
+          "url": "https://www.energy.gov/articles/fact-sheet-delivering-president-trumps-promise-unleash-prosperity-and-security-united",
+          "date": "2026-12-01"
+        }
+      ],
+      "note": ""
     },
     {
       "key": "education",
@@ -273,6 +274,18 @@
       "color": "#00274d",
       "list_url": "https://www.dhs.gov/news-releases",
       "items": [
+        {
+          "title_en": "DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE",
+          "title_ko": "미 국토안보부, 버지니아주의 불체자 보호 정책을 지지하는 정치인들이 지방 당국에 ICE와의 287(g) 협력 중단을 강요한 것을 비난",
+          "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g",
+          "date": "2026-11-30"
+        },
+        {
+          "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Robbers",
+          "title_ko": "최악 중의 최악: ICE가 살인자, 소아성애자, 강도를 체포하다",
+          "url": "https://www.dhs.gov/news/2026/11/30/worst-worst-ice-arrests-murderers-pedophiles-and-robbers",
+          "date": "2026-11-30"
+        },
         {
           "title_en": "Mexican Alien Granted Green Card by Obama Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day",
           "title_ko": "오바마 행정부가 그린카드를 발급한 멕시코인 이민자가 추수감사절에 음주 운전 사고를 내고 팜비치 카운티 보안관청 소속 형사를 사망케 하다",
@@ -299,38 +312,26 @@
         },
         {
           "title_en": "DHS Blasts Sanctuary Politicians in California for Abandoning ICE Officers Surrounded by Angry Mob in Long Beach",
-          "title_ko": "미 국토안보부(DHS), 롱비치에서 분노한 군중에게 둘러싸인 이민국(ICE) 요원들을 외면한 캘리포니아주 불체자 보호 도시(Sanctuary City) 정치인들을 강하게 비난",
+          "title_ko": "미 국토안보부(DHS), 롱비치에서 분노한 군중에게 둘러싸인 이민국(ICE) 요원들을 버린 캘리포니아주 불체자 보호 정책 지지 정치인들을 비난",
           "url": "https://www.dhs.gov/news/2026/11/25/dhs-blasts-sanctuary-politicians-california-abandoning-ice-officers-surrounded",
           "date": "2026-11-25"
         },
         {
           "title_en": "DHS Condemns Washington Sanctuary Politicians, Highlights Worst Illegal Aliens with Criminal Histories in Washington State",
-          "title_ko": "미 국토안보부, 워싱턴주 불법 이민자 보호 정책을 펼치는 정치인들을 비난하며 워싱턴주 내 범죄 전력이 있는 최악의 불법 이민자들을 조명",
+          "title_ko": "미 국토안보부, 워싱턴주 범죄 전과가 있는 최악의 불법 이민자를 부각시키며 워싱턴주 범죄 피난처 정치인들을 비난",
           "url": "https://www.dhs.gov/news/2026/11/25/dhs-condemns-washington-sanctuary-politicians-highlights-worst-illegal-aliens",
           "date": "2026-11-25"
         },
         {
           "title_en": "SANCTUARY CALAMITY: DHS Calls on New York Sanctuary Politicians to Not Release Criminal Illegal Alien Charged with Murdering, Strangling, and Sexually Assaulting a 62-Year-Old Woman",
-          "title_ko": "범죄 은신처 사태: 국토안보부, 62세 여성을 살해하고, 목 졸라 죽이고, 성폭행한 혐의를 받는 불법 이민자 범죄자를 석방하지 말라고 뉴욕의 범죄 은신처 정책을 지지하는 정치인들에게 촉구",
+          "title_ko": "범죄 은신처 사태: 국토안보부, 62세 여성을 살해하고, 목 졸리고, 성폭행한 혐의를 받는 불법 체류 범죄자를 석방하지 말라고 뉴욕의 범죄 은신처 정책을 지지하는 정치인들에게 촉구",
           "url": "https://www.dhs.gov/news/2026/11/24/sanctuary-calamity-dhs-calls-new-york-sanctuary-politicians-not-release-criminal",
           "date": "2026-11-24"
         },
         {
           "title_en": "Human Trafficker, Wife Beater, and MS-13 Gang Member Kilmar Garcia Self-Deports from the United States",
-          "title_ko": "인신매매범, 아내 폭행범, MS-13 갱단 구성원인 킬마르 가르시아가 미국에서 자진 출국",
+          "title_ko": "인신매매범, 아내 폭행범, MS-13 갱단 구성원인 킬마르 가르시아가 미국에서 자진 추방됨",
           "url": "https://www.dhs.gov/news/2026/11/24/human-trafficker-wife-beater-and-ms-13-gang-member-kilmar-garcia-self-deports",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "TSA Is Ready for Thanksgiving Passenger Volumes, Urges Travelers to Plan Ahead",
-          "title_ko": "TSA, 추수감사절 승객 수 증가에 대비 완료, 여행객들에게 사전 계획 수립을 당부",
-          "url": "https://www.dhs.gov/news/2026/11/24/tsa-ready-thanksgiving-passenger-volumes-urges-travelers-plan-ahead",
-          "date": "2026-11-24"
-        },
-        {
-          "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Domestic Assailants",
-          "title_ko": "최악 중의 최악: ICE가 살인자, 소아성애자, 가정폭력 가해자를 체포하다",
-          "url": "https://www.dhs.gov/news/2026/11/24/worst-worst-ice-arrests-murderers-pedophiles-and-domestic-assailants",
           "date": "2026-11-24"
         }
       ],
@@ -375,7 +376,7 @@
         },
         {
           "title_en": "WInter Enrollment and Resource Fair",
-          "title_ko": "겨울학기 등록 및 자원 박람회",
+          "title_ko": "겨울학기 등록 및 자료 박람회",
           "url": "https://discover.va.gov/events/winter-enrollment-and-resource-fair/",
           "date": "2026-12-01"
         }
@@ -396,7 +397,7 @@
     "gemini_key_present": true,
     "gemini_model": "gemini-3.8-flash",
     "gemini_translate_batches": {
-      "translate_ok": 0,
+      "translate_ok": 1,
       "translate_fail": 7
     },
     "last_gemini_error": "summary: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
