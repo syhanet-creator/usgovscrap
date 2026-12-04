@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03 20:51:21",
+  "generated_at": "2026-12-04 10:30:13",
   "period_days": 7,
   "translation_available": true,
   "agencies": [
@@ -10,6 +10,12 @@
       "color": "#1f3a5f",
       "list_url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
       "items": [
+        {
+          "title_en": "Presidential Message on National Impaired Driving Prevention Month",
+          "title_ko": "음주·약물 운전 예방의 달을 맞아 대통령이 전하는 메시지",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
+          "date": "2026-12-03"
+        },
         {
           "title_en": "Congressional Bill H.R. 2347 Signed into Law",
           "title_ko": "하원 법안 H.R. 2347이 법률로 제정됨",
@@ -24,7 +30,7 @@
         },
         {
           "title_en": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
-          "title_ko": "의회 법안 H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, H.R. 8454가 법률로 제정됨",
+          "title_ko": "의회 법안 H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834 및 H.R. 8454가 법률로 제정됨",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
           "date": "2026-12-02"
         },
@@ -42,7 +48,7 @@
         },
         {
           "title_en": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-          "title_ko": "멜라니아 트럼프 영부인이 위탁 가정에서 입양된 아동과 군인 자녀들을 백악관으로 초청",
+          "title_ko": "멜라니아 트럼프 여사가 위탁 보호에서 입양된 아동과 군인 자녀들을 백악관으로 초대했습니다.",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/11/first-lady-melania-trump-welcomes-children-adopted-from-foster-care-and-military-children-to-the-white-house/",
           "date": "2026-11-30"
         },
@@ -79,13 +85,13 @@
         },
         {
           "title_en": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-          "title_ko": "Operation Economic Outcast가 파키스탄에 본사를 둔 은행의 UAE 지점을 겨냥하다",
+          "title_ko": "Operation Economic Outcast, 파키스탄에 본사를 둔 은행의 UAE 지점을 겨냥",
           "url": "https://home.treasury.gov/news/press-releases/sb0702/",
           "date": "2026-12-02"
         },
         {
           "title_en": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-          "title_ko": "경제적 소외 계층을 겨냥한 작전 100일: 이란 정권에 닥친 연쇄적 붕괴",
+          "title_ko": "경제적 고립 작전 100일: 이란 정권에 닥친 연쇄적 붕괴",
           "url": "https://home.treasury.gov/news/press-releases/sb0701/",
           "date": "2026-12-02"
         },
@@ -107,37 +113,37 @@
       "items": [
         {
           "title_en": "Army Reserve Marksmanship Unit Turns Competition Success Into Training Opportunities",
-          "title_ko": "육군 예비군 사격술 부대가 대회 우승을 훈련 기회로 전환",
+          "title_ko": "미 육군 예비군 사격부대, 대회 성과를 교육 훈련 기회로 전환",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4663068/army-reserve-marksmanship-unit-turns-competition-success-into-training-opportun/",
           "date": "2026-12-02"
         },
         {
           "title_en": "Face of Defense: How Faith, Grit and the Fleet Transformed a Navy Chaplain Into an Elite Endurance Athlete",
-          "title_ko": "국방의 얼굴: 신앙, 투지, 함대가 해군 군목을 엘리트 지구력 운동선수로 변화시킨 이야기",
+          "title_ko": "국방의 얼굴: 신앙과 끈기, 함대가 해군 군종장교를 정상급 지구력 운동선수로 변화시킨 여정",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4642986/face-of-defense-how-faith-grit-and-the-fleet-transformed-a-navy-chaplain-into-a/",
           "date": "2026-12-01"
         },
         {
           "title_en": "Medal of Honor Monday: Army Air Forces Maj. Richard Ira Bong",
-          "title_ko": "명예 훈장 월요일: 육군 항공대 리처드 아이라 봉(Richard Ira Bong) 소령",
+          "title_ko": "명예훈장의 날: 육군 항공대 리처드 아이라 봉 소령",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4604497/medal-of-honor-monday-army-air-forces-maj-richard-ira-bong/",
           "date": "2026-11-30"
         },
         {
           "title_en": "A Promise Kept: Marine Corps Mustang Carves His Own Path",
-          "title_ko": "지켜진 약속: 해병대 출신 머스탱이 스스로 개척한 길",
+          "title_ko": "지켜진 약속: 자신만의 길을 개척한 해병대 머스탱 장교",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4660643/a-promise-kept-marine-corps-mustang-carves-his-own-path/",
           "date": "2026-11-27"
         },
         {
           "title_en": "Overseas Service Members Get Taste of Home During Thanksgiving Lunch",
-          "title_ko": "해외 주둔 군인들이 추수감사절 점심 식사를 통해 고향의 맛을 느낍니다.",
+          "title_ko": "해외 파병 장병들, 추수감사절 오찬으로 고향의 맛 느껴",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4660620/overseas-service-members-get-taste-of-home-during-thanksgiving-lunch/",
           "date": "2026-11-27"
         },
         {
           "title_en": "Military Compensation Evolved During, After Revolutionary War",
-          "title_ko": "혁명 전쟁 중 및 이후 진화한 군인 보상",
+          "title_ko": "미국 독립전쟁 기간과 종전 후 진화한 군 보상 체계",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4600835/military-compensation-evolved-during-after-revolutionary-war/",
           "date": "2026-11-27"
         }
@@ -152,8 +158,20 @@
       "list_url": "https://www.justice.gov/news",
       "items": [
         {
+          "title_en": "Estonian National Pleads Guilty to Laundering Health Care Fraud Proceeds",
+          "title_ko": "에스토니아 국적자가 의료보험 사기 수익금 세탁 혐의를 인정하다",
+          "url": "https://www.justice.gov/opa/pr/estonian-foreign-national-pleads-guilty-laundering-health-care-fraud-proceeds",
+          "date": "2026-12-03"
+        },
+        {
+          "title_en": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
+          "title_ko": "미국 법무부 슈퍼 인텔리전스 태스크포스, 기업 컴플라이언스 관련 지침 발표",
+          "url": "https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance",
+          "date": "2026-12-03"
+        },
+        {
           "title_en": "The Department of Justice Files Complaint Against the State of Illinois for a Second Time to Challenge Its Renewed Attempt to Provide In-State Tuition to Illegal Aliens",
-          "title_ko": "법무부가 불법 이민자에게 주 내 수업료를 제공하려는 일리노이주의 재시도에 이의를 제기하며 두 번째로 해당 주를 상대로 소송을 제기했습니다.",
+          "title_ko": "법무부가 불법 이민자에게 주 내 학비를 제공하려는 일리노이주의 재시도에 이의를 제기하기 위해 두 번째로 해당 주를 상대로 소송을 제기했습니다.",
           "url": "https://www.justice.gov/opa/pr/department-justice-files-complaint-against-state-illinois-second-time-challenge-its-renewed",
           "date": "2026-12-03"
         },
@@ -171,7 +189,7 @@
         },
         {
           "title_en": "13 Indianapolis Defendants Tied to “Father Killers” Gang Charged with RICO Conspiracy, Drug Trafficking Conspiracy, and Multiple Murders Following Homeland Security Task Force Investigation",
-          "title_ko": "인디애나폴리스의 '아버지 살해범' 갱단과 연관된 피고인 13명, 국토안보부 특별수사팀의 수사 결과 RICO법 위반 음모, 마약 밀매 음모 및 다수 살인 혐의로 기소",
+          "title_ko": "인디애나폴리스의 피고인 13명이 '파더 킬러(Father Killers)' 갱단과 연관되어 RICO법 위반 음모, 마약 밀매 음모 및 다수의 살인 혐의로 기소됨. 국토안보부 특별수사팀의 수사 결과에 따른 조치.",
           "url": "https://www.justice.gov/opa/pr/13-indianapolis-defendants-tied-father-killers-gang-charged-rico-conspiracy-drug-trafficking",
           "date": "2026-12-03"
         },
@@ -183,19 +201,19 @@
         },
         {
           "title_en": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
-          "title_ko": "세일럼 거주 남성, 테슬라 대리점에 대한 화염병 공격 혐의를 인정하다",
+          "title_ko": "세일럼 남성, 테슬라 대리점에 대한 화염병 공격 혐의로 유죄 인정",
           "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
           "date": "2026-12-02"
         },
         {
           "title_en": "Justice Department Opinion Reaffirms Parents’ Right to Know About Their Children’s Gender Identity and School Curriculum",
-          "title_ko": "법무부 의견은 부모가 자녀의 성 정체성과 학교 커리큘럼에 대해 알 권리를 재확인합니다.",
+          "title_ko": "법무부 의견이 자녀의 성 정체성과 학교 교육 과정에 대해 알 권리가 부모에게 있음을 재확인",
           "url": "https://www.justice.gov/opa/pr/justice-department-opinion-reaffirms-parents-right-know-about-their-childrens-gender",
           "date": "2026-12-02"
         },
         {
           "title_en": "Member of Vast International Alien Smuggling Organization Sentenced",
-          "title_ko": "대규모 국제 이민자 밀입국 조직의 일원에게 선고가 내려졌습니다.",
+          "title_ko": "대규모 국제 불법 이민자 밀입국 조직의 일원에게 선고가 내려짐",
           "url": "https://www.justice.gov/opa/pr/member-vast-international-alien-smuggling-organization-sentenced",
           "date": "2026-12-02"
         },
@@ -209,18 +227,6 @@
           "title_en": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
           "title_ko": "중국인 '여성 사업가', 외국인 대리인 행세 및 연방 기관에 허위 진술 혐의로 기소",
           "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
-          "date": "2026-12-01"
-        },
-        {
-          "title_en": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
-          "title_ko": "법무부가 핵심 건설 자재 시장의 경쟁을 회복하기 위한 구제책을 확보하다",
-          "url": "https://www.justice.gov/opa/pr/justice-department-obtains-remedies-restore-competition-critical-construction-products",
-          "date": "2026-12-01"
-        },
-        {
-          "title_en": "Justice Department Supports Christian Groups’ Lawsuits Seeking Relief for Youth and Educational Programs",
-          "title_ko": "법무부, 청소년 및 교육 프로그램을 위한 구제를 청구하는 기독교 단체의 소송을 지지",
-          "url": "https://www.justice.gov/opa/pr/justice-department-supports-christian-groups-lawsuits-seeking-relief-youth-and-educational",
           "date": "2026-12-01"
         }
       ],
@@ -298,7 +304,7 @@
       "items": [
         {
           "title_en": "FACT SHEET: Delivering on President Trump's Promise to Unleash Prosperity and Security for the United States and Venezuela",
-          "title_ko": "팩트 시트: 미국과 베네수엘라의 번영과 안보를 위한 트럼프 대통령의 약속 이행",
+          "title_ko": "팩트 시트: 미국과 베네수엘라의 번영과 안보를 실현하겠다는 트럼프 대통령의 약속 이행",
           "url": "https://www.energy.gov/articles/fact-sheet-delivering-president-trumps-promise-unleash-prosperity-and-security-united",
           "date": "2026-12-01"
         }
@@ -322,6 +328,12 @@
       "list_url": "https://www.dhs.gov/news-releases",
       "items": [
         {
+          "title_en": "DHS Condemns Dangerous Targeting of ICE Officers at Hilton Garden Inn Burbank by Far-Left Activists, Commends Hilton for Launching an Investigation",
+          "title_ko": "국토안보부(DHS), 극좌파 활동가들이 힐튼 가든 인 버뱅크에서 이민국(ICE) 소속 공무원을 위험한 방식으로 표적 삼은 것을 규탄하고, 힐튼이 조사에 착수한 것을 높이 평가",
+          "url": "https://www.dhs.gov/news/2026/12/03/dhs-condemns-dangerous-targeting-ice-officers-hilton-garden-inn-burbank-far-left",
+          "date": "2026-12-03"
+        },
+        {
           "title_en": "SANCTUARY INSANITY: DHS Calls Out Fairfax County Sanctuary Politicians for Releasing Illegal Alien Charged with Felony Drug Trafficking",
           "title_ko": "범죄 피난처의 광기: 국토안보부, 중범죄인 마약 밀매 혐의로 기소된 불법 이민자를 석방한 페어팩스 카운티 범죄 피난처 정책 지지 정치인들을 비난",
           "url": "https://www.dhs.gov/news/2026/12/03/sanctuary-insanity-dhs-calls-out-fairfax-county-sanctuary-politicians-releasing",
@@ -335,13 +347,13 @@
         },
         {
           "title_en": "WORST OF THE WORST: ICE Arrests Pedophiles, Drug Traffickers, and Robbers",
-          "title_ko": "최악 중의 최악: ICE가 소아성애자, 마약 밀매자, 강도를 체포하다",
+          "title_ko": "최악 중의 최악: ICE가 소아성애자, 마약 밀매업자, 강도를 체포하다",
           "url": "https://www.dhs.gov/news/2026/12/03/worst-worst-ice-arrests-pedophiles-drug-traffickers-and-robbers",
           "date": "2026-12-03"
         },
         {
           "title_en": "DHS Calls Out Governor Spanberger and Virginia Sanctuary Politicians for Allowing Fairfax County to Become a Hotbed of Illegal Alien Crime",
-          "title_ko": "미 국토안보부, 페어팩스 카운티가 불법 이민자 범죄의 온상이 되는 것을 허용한 스판버거 주지사와 버지니아주 '범죄자 은신처' 정치인들을 비난",
+          "title_ko": "미 국토안보부, 페어팩스 카운티가 불법 이민자 범죄의 온상이 되는 것을 허용한 스판버거 주지사와 버지니아주 불체자 보호 정책 지지 정치인들을 비판",
           "url": "https://www.dhs.gov/news/2026/12/02/dhs-calls-out-governor-spanberger-and-virginia-sanctuary-politicians-allowing",
           "date": "2026-12-02"
         },
@@ -353,7 +365,7 @@
         },
         {
           "title_en": "SANCTUARY INSANITY: DHS Deports Illegal Alien Released by Illinois Sanctuary Politicians Despite Being Charged with Aggravated Assault",
-          "title_ko": "범죄 피난처의 광기: 일리노이주 범죄 피난처 정책을 지지하는 정치인들이 중대한 폭행 혐의로 기소된 불법 이민자를 석방하자 국토안보부(DHS)가 해당 이민자를 추방",
+          "title_ko": "범죄 피난처의 광기: 일리노이주 범죄 피난처 정책을 지지하는 정치인들이 중대한 폭행 혐의로 기소된 불법 이민자를 석방하자 국토안보부(DHS)가 해당 이민자를 추방하다",
           "url": "https://www.dhs.gov/news/2026/12/02/sanctuary-insanity-dhs-deports-illegal-alien-released-illinois-sanctuary",
           "date": "2026-12-02"
         },
@@ -365,21 +377,15 @@
         },
         {
           "title_en": "SANCTUARY INSANITY: ICE Arrests and Deports Illegal Alien Convicted Three Times for Child Cruelty After Los Angeles Sanctuary Politicians Released Him",
-          "title_ko": "피난처의 광기: 로스앤젤레스 피난처 정책을 지지하는 정치인들이 아동 학대로 세 차례 유죄 판결을 받은 불법 이민자를 석방한 후, ICE가 그를 체포하고 추방하다",
+          "title_ko": "피난처 정책의 부작용: 로스앤젤레스 피난처 정책을 지지하는 정치인들이 아동 학대로 세 차례 유죄 판결을 받은 불법 이민자를 석방한 후, ICE가 이자를 체포하여 추방",
           "url": "https://www.dhs.gov/news/2026/12/01/sanctuary-insanity-ice-arrests-and-deports-illegal-alien-convicted-three-times",
           "date": "2026-12-01"
         },
         {
           "title_en": "Illegal Alien Released Into the Country by Biden Administration Savagely Bites ICE Officer During Arrest in New Jersey",
-          "title_ko": "바이든 행정부가 입국을 허용한 불법 이민자가 뉴저지주에서 체포되는 과정에서 ICE 요원을 잔인하게 물어뜯음",
+          "title_ko": "바이든 행정부가 입국을 허용한 불법 이민자가 뉴저지주에서 체포되는 과정에서 이민국(ICE) 직원을 잔인하게 물어뜯음",
           "url": "https://www.dhs.gov/news/2026/12/01/illegal-alien-released-country-biden-administration-savagely-bites-ice-officer",
           "date": "2026-12-01"
-        },
-        {
-          "title_en": "DHS Condemns Sanctuary Politicians in Virginia for Forcing Local Authorities to End 287(g) Cooperation with ICE",
-          "title_ko": "국토안보부, 버지니아주 불체자 보호 정책을 지지하는 정치인들이 지방 당국에 ICE와의 287(g) 협력 중단을 강요한 것을 비난",
-          "url": "https://www.dhs.gov/news/2026/11/30/dhs-condemns-sanctuary-politicians-virginia-forcing-local-authorities-end-287g",
-          "date": "2026-11-30"
         }
       ],
       "note": ""
@@ -392,40 +398,40 @@
       "list_url": "https://news.va.gov/",
       "items": [
         {
-          "title_en": "Montezuma Creek Claims Clinic",
-          "title_ko": "몬테수마 크리크 청구 클리닉",
-          "url": "https://discover.va.gov/events/montezuma-creek-claims-clinic/",
-          "date": "2026-12-03"
+          "title_en": "Highland Senior Center Veterans Outreach",
+          "title_ko": "하이랜드 시니어 센터 재향군인 지원 프로그램",
+          "url": "https://discover.va.gov/events/highland-senior-center-veterans-outreach-4/",
+          "date": "2026-12-08"
         },
         {
-          "title_en": "Veterans Claim Clinic",
-          "title_ko": "재향군인 청구 클리닉",
-          "url": "https://discover.va.gov/events/veterans-claim-clinic/",
-          "date": "2026-12-03"
+          "title_en": "Veteran Resource fair",
+          "title_ko": "재향군인 지원 박람회",
+          "url": "https://discover.va.gov/events/veteran-resource-fair-9/",
+          "date": "2026-12-07"
         },
         {
-          "title_en": "Bear Canyon Senior Center Veterans Outreach",
-          "title_ko": "베어 캐니언 시니어 센터 재향군인 지원 프로그램",
-          "url": "https://discover.va.gov/events/bear-canyon-senior-center-veterans-outreach-7/",
-          "date": "2026-12-03"
+          "title_en": "Veterans Town Hall",
+          "title_ko": "재향군인 타운홀 미팅",
+          "url": "https://discover.va.gov/events/veterans-town-hall-8/",
+          "date": "2026-12-07"
         },
         {
-          "title_en": "Mendocino County Veterans Stand Down",
-          "title_ko": "멘도시노 카운티 재향군인 지원 행사",
-          "url": "https://discover.va.gov/events/mendocino-county-veterans-stand-down/",
-          "date": "2026-12-03"
+          "title_en": "PACT Act in Swansea: Connect With VA Health Care and Benefits",
+          "title_ko": "스완지 PACT 법: VA 의료 서비스 및 수당과 연결",
+          "url": "https://discover.va.gov/events/pact-act-in-swansea-connect-with-va-health-care-and-benefits/",
+          "date": "2026-12-05"
         },
         {
-          "title_en": "Salmon, ID Community Outreach",
-          "title_ko": "아이다호주 살먼 지역사회 지원",
-          "url": "https://discover.va.gov/events/salmon-id-community-outreach/",
-          "date": "2026-12-03"
+          "title_en": "Kentucky Department of Veterans Affairs Women Veterans Memorial Registry",
+          "title_ko": "켄터키주 재향군인회 여성 재향군인 추모 명부",
+          "url": "https://discover.va.gov/events/kentucky-department-of-veterans-affairs-women-veterans-memorial-registry/",
+          "date": "2026-12-04"
         },
         {
-          "title_en": "Veteran Town Hall on New West Chesterfield Outpatient Clinic",
-          "title_ko": "뉴 웨스트 체스터필드 외래 환자 클리닉에 대한 재향군인 타운홀 미팅",
-          "url": "https://discover.va.gov/events/veteran-town-hall-on-new-west-chesterfield-outpatient-clinic/",
-          "date": "2026-12-03"
+          "title_en": "Women Veterans Focus Group",
+          "title_ko": "여성 재향군인 포커스 그룹",
+          "url": "https://discover.va.gov/events/women-veterans-focus-group-2/",
+          "date": "2026-12-04"
         }
       ],
       "note": ""
@@ -444,9 +450,9 @@
     "gemini_key_present": true,
     "gemini_model": "gemini-3.8-flash",
     "gemini_translate_batches": {
-      "translate_ok": 0,
-      "translate_fail": 7
+      "translate_ok": 1,
+      "translate_fail": 6
     },
-    "last_gemini_error": "summary: HTTP 503: {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n"
+    "last_gemini_error": "summary: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
   }
 }
