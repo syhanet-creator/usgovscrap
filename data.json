@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 05:17:37",
+  "generated_at": "2026-12-10 09:11:27",
   "period_days": 7,
   "translation_available": true,
   "agencies": [
@@ -11,58 +11,40 @@
       "list_url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
       "items": [
         {
+          "title_en": "Congressional Bills H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496, and H.R. 1155 Signed into Law",
+          "title_ko": "의회 법안 H.R. 973, H.R. 1190, H.R. 2478, H.R. 5235, H.R. 9496 및 H.R. 1155가 법률로 제정됨",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-973-h-r-1190-h-r-2478-h-r-5235-h-r-9496-and-h-r-1155-signed-into-law/",
+          "date": "2026-12-09"
+        },
+        {
           "title_en": "First Lady Melania Trump Brings Hope and Comfort to Children and their Families at Children’s National Hospital",
-          "title_ko": "멜라니아 트럼프 여사, 국립아동병원 방문해 어린이들과 가족들에게 희망과 위로 전해",
+          "title_ko": "멜라니아 트럼프 여사가 국립 소아병원에서 어린이들과 그 가족들에게 희망과 위로를 전했습니다.",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-brings-hope-and-comfort-to-children-and-their-families-at-childrens-national-hospital/",
           "date": "2026-12-08"
         },
         {
           "title_en": "First Lady Melania Trump Continues Holiday Tradition with Visit to Children’s National Hospital",
-          "title_ko": "멜라니아 트럼프 여사, 국립아동병원 방문하며 연말 전통 이어가",
+          "title_ko": "멜라니아 트럼프 여사가 어린이 국립병원 방문으로 연말연시 전통을 이어갑니다",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-continues-holiday-tradition-with-visit-to-childrens-national-hospital/",
           "date": "2026-12-08"
         },
         {
           "title_en": "Presidential Message on Hanukkah",
-          "title_ko": "하누카 기념 대통령 메시지",
+          "title_ko": "하누카를 맞아 대통령이 전하는 메시지",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-hanukkah-4304/",
           "date": "2026-12-04"
         },
         {
           "title_en": "Presidential Message on National Impaired Driving Prevention Month",
-          "title_ko": "전미 음주·약물운전 예방의 달 기념 대통령 메시지",
+          "title_ko": "음주·약물 운전 예방의 달을 맞아 대통령이 전하는 메시지",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-national-impaired-driving-prevention-month-dd44/",
           "date": "2026-12-03"
         },
         {
           "title_en": "Congressional Bill H.R. 2347 Signed into Law",
-          "title_ko": "연방 하원 법안 H.R. 2347호 법률안 서명",
+          "title_ko": "하원 법안 H.R. 2347이 법률로 제정됨",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-2347-signed-into-law/",
           "date": "2026-12-03"
-        },
-        {
-          "title_en": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
-          "title_ko": "먼로주의 발표 203주년 기념 대통령 메시지",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
-          "date": "2026-12-02"
-        },
-        {
-          "title_en": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
-          "title_ko": "연방 하원 법안 H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, H.R. 8454호 법률안 서명",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bills-h-r-2302-h-r-2400-h-r-5254-h-r-7834-and-h-r-8454-signed-into-law/",
-          "date": "2026-12-02"
-        },
-        {
-          "title_en": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
-          "title_ko": "멜라니아 트럼프 여사, 블레어 하우스의 정신과 항구적 세계 평화 추구 기려",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-honors-the-spirit-of-blair-house-and-the-enduring-pursuit-of-world-peace/",
-          "date": "2026-12-02"
-        },
-        {
-          "title_en": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
-          "title_ko": "멜라니아 트럼프 여사: 오늘의 관대한 나눔이 내일의 혁신가들에게 영감을 줄 수 있어",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
-          "date": "2026-12-02"
         }
       ],
       "note": ""
@@ -84,46 +66,46 @@
       "list_url": "https://home.treasury.gov/news/press-releases",
       "items": [
         {
+          "title_en": "FATF Report Recognizes U.S. Leadership in Combating Illicit Finance",
+          "title_ko": "FATF 보고서, 불법 금융 단속에 있어 미국의 선도적 역할 인정",
+          "url": "https://home.treasury.gov/news/press-releases/sb0709/",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "Treasury Targets Senior Cartel de Jalisco Nueva Generacion Leader’s Network",
+          "title_ko": "재무부, 할리스코 신세대 카르텔(Cartel de Jalisco Nueva Generacion)의 고위 지도부 네트워크를 제재 대상에 포함",
+          "url": "https://home.treasury.gov/news/press-releases/sb0708/",
+          "date": "2026-12-09"
+        },
+        {
           "title_en": "Remarks from Secretary of the Treasury Scott Bessent on Operation Economic Outcast",
-          "title_ko": "스콧 베센트 재무장관, '경제적 아웃캐스트 작전' 관련 발언",
+          "title_ko": "경제적 소외층 지원 작전(Operation Economic Outcast)에 대한 스콧 베센트 재무장관의 발언",
           "url": "https://home.treasury.gov/news/press-releases/sb0707/",
           "date": "2026-12-08"
         },
         {
           "title_en": "Operation Economic Outcast Targets Major Oil Network",
-          "title_ko": "'경제적 아웃캐스트 작전', 주요 석유 유통망 정조준",
+          "title_ko": "'경제적 낙오자' 작전, 주요 석유 네트워크를 겨냥하다",
           "url": "https://home.treasury.gov/news/press-releases/sb0706/",
           "date": "2026-12-08"
         },
         {
           "title_en": "Treasury Announces Fourth Round of Sanctions Modernization Actions",
-          "title_ko": "재무부, 4차 제재 현대화 조치 발표",
+          "title_ko": "재무부, 제4차 제재 현대화 조치 발표",
           "url": "https://home.treasury.gov/news/press-releases/sb0705/",
           "date": "2026-12-07"
         },
         {
           "title_en": "The Trump Administration Congratulates Alaska for Leading the Way on Expanding Educational Opportunities",
-          "title_ko": "트럼프 행정부, 교육 기회 확대 선도한 알래스카주에 축하 표명",
+          "title_ko": "트럼프 행정부, 교육 기회 확대에 앞장선 알래스카에 축하의 뜻 전해",
           "url": "https://home.treasury.gov/news/press-releases/sb0704/",
           "date": "2026-12-04"
         },
         {
           "title_en": "READOUT: Secretary of the Treasury Scott Bessent’s Call with Japanese Minister of Finance Satsuki Katayama",
-          "title_ko": "[통화 결과] 스콧 베센트 재무장관, 가타야마 사쓰키 일본 재무상과 유선 협의",
+          "title_ko": "브리핑: 스콧 베센트 재무장관과 가타야마 사츠키 일본 재무상의 통화",
           "url": "https://home.treasury.gov/news/press-releases/sb0703/",
           "date": "2026-12-03"
-        },
-        {
-          "title_en": "Operation Economic Outcast Targets UAE Branches of Pakistan-Based Bank",
-          "title_ko": "'경제적 아웃캐스트 작전', 파키스탄계 은행 아랍에미리트 지점 정조준",
-          "url": "https://home.treasury.gov/news/press-releases/sb0702/",
-          "date": "2026-12-02"
-        },
-        {
-          "title_en": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
-          "title_ko": "'경제적 아웃캐스트 작전' 100일: 도미노처럼 무너지는 이란 정권",
-          "url": "https://home.treasury.gov/news/press-releases/sb0701/",
-          "date": "2026-12-02"
         }
       ],
       "note": ""
@@ -137,33 +119,27 @@
       "items": [
         {
           "title_en": "Bringing Them Home: The Work Behind a Disinterment",
-          "title_ko": "조국의 품으로: 유해 개장 작업 이면의 노력",
+          "title_ko": "유해를 고국으로 모셔오기: 유해 발굴 작업의 이면",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4670137/bringing-them-home-the-work-behind-a-disinterment/",
           "date": "2026-12-07"
         },
         {
           "title_en": "Medal of Honor Monday: Navy Capt. Mervyn Sharp Bennion",
-          "title_ko": "명예훈장의 날: 머빈 샤프 베니언 해군 대령",
+          "title_ko": "명예 훈장 월요일: 해군 머빈 섕프 베니언(Mervyn Sharp Bennion) 대령",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4611598/medal-of-honor-monday-navy-capt-mervyn-sharp-bennion/",
           "date": "2026-12-07"
         },
         {
           "title_en": "Military Nurses Respond on a 'Date Which Will Live in Infamy'",
-          "title_ko": "'치욕의 날' 현장을 지킨 군 간호장교들",
+          "title_ko": "'영원히 악명으로 남을 날'에 대응하는 군 간호사들",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4669049/military-nurses-respond-on-a-date-which-will-live-in-infamy/",
           "date": "2026-12-04"
         },
         {
           "title_en": "Accurate Maps Key to America's Victory in Revolutionary War",
-          "title_ko": "미국 독립전쟁 승리의 핵심 열쇠가 된 정확한 지도",
+          "title_ko": "미국 독립 전쟁에서 미국의 승리를 이끈 정확한 지도",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4604982/accurate-maps-key-to-americas-victory-in-revolutionary-war/",
           "date": "2026-12-04"
-        },
-        {
-          "title_en": "Army Reserve Marksmanship Unit Turns Competition Success Into Training Opportunities",
-          "title_ko": "육군 예비군 사격단, 대회 성과를 교육 훈련 기회로 연계",
-          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4663068/army-reserve-marksmanship-unit-turns-competition-success-into-training-opportun/",
-          "date": "2026-12-02"
         }
       ],
       "note": ""
@@ -176,75 +152,75 @@
       "list_url": "https://www.justice.gov/news",
       "items": [
         {
+          "title_en": "Three Memphis Gang Members Sentenced for Racketeering, Robbery, Gun Crimes, and Drug Crimes",
+          "title_ko": "멤피스 갱단 조직원 3명, 조직적 범죄, 강도, 총기 범죄, 마약 범죄로 유죄 판결",
+          "url": "https://www.justice.gov/opa/pr/three-memphis-gang-members-sentenced-racketeering-robbery-gun-crimes-and-drug-crimes",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "Justice Department Secures Agreement Ending Race and National Origin Discrimination in Housing Resources in Multnomah County, Oregon",
+          "title_ko": "법무부, 오리건주 멀트노마 카운티의 주택 자원 관련 인종 및 출신 국가 차별을 종식하는 합의 도출",
+          "url": "https://www.justice.gov/opa/pr/justice-department-secures-agreement-ending-race-and-national-origin-discrimination-housing",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "Illegal Alien Siblings from Honduras Plead Guilty to Alien Smuggling and Fraudulently Sponsoring Unaccompanied Alien Child",
+          "title_ko": "온두라스 출신의 불법 체류자 남매가 불법 이민자 밀입국 및 동반 보호자가 없는 미성년 불법 이민자 위장 후원 혐의를 인정하다",
+          "url": "https://www.justice.gov/opa/pr/illegal-alien-siblings-honduras-plead-guilty-alien-smuggling-and-fraudulently-sponsoring",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "Justice Department Files Complaint Against Manufacturers and Retailers of Allegedly Imminently Hazardous Immersion Water Heaters",
+          "title_ko": "법무부, 위험성이 매우 높은 것으로 의심되는 침지식 온수기 제조업체 및 소매업체를 상대로 소송 제기",
+          "url": "https://www.justice.gov/opa/pr/justice-department-files-complaint-against-manufacturers-and-retailers-allegedly-imminently",
+          "date": "2026-12-09"
+        },
+        {
           "title_en": "Extradited Colombian National Pleads Guilty for Role in  Human Smuggling Scheme Involving Disappearance of Boat Carrying 40 Aliens and 2 Captains",
-          "title_ko": "미국으로 인도된 콜롬비아인, 이주민 40명 및 선장 2명 탑승 선박 실종 밀입국 범죄 가담 혐의 유죄 인정",
+          "title_ko": "40명의 외국인과 2명의 선장을 태운 선박의 실종과 관련된 인신 밀매 조직에서 역할을 한 혐의로 기소된 콜롬비아 국적의 피의자가 범죄 혐의를 인정하다",
           "url": "https://www.justice.gov/opa/pr/extradited-colombian-national-pleads-guilty-role-human-smuggling-scheme-involving",
           "date": "2026-12-08"
         },
         {
           "title_en": "Justice Department Finds Nashville Engaged in Racial Discrimination Through Contracting Program",
-          "title_ko": "미 법무부, 내슈빌시의 계약 프로그램 내 인종차별 행위 확인",
+          "title_ko": "미 법무부, 내슈빌시가 계약 프로그램을 통해 인종 차별에 가담한 사실을 확인함",
           "url": "https://www.justice.gov/opa/pr/justice-department-finds-nashville-engaged-racial-discrimination-through-contracting-program",
           "date": "2026-12-08"
         },
         {
           "title_en": "Arizona Tax Preparer Sentenced for Filing False Tax Returns as Part of a Nationwide Abusive-Trust Tax Shelter Scheme",
-          "title_ko": "애리조나주 세무대리인, 전국적 신탁 악용 조세회피처 수법 허위 세무신고 혐의로 징역형 선고",
+          "title_ko": "전국적인 불법 신탁 조세 회피 계획의 일환으로 허위 세금 신고서를 제출한 애리조나주 세무사, 유죄 판결",
           "url": "https://www.justice.gov/opa/pr/arizona-tax-preparer-sentenced-filing-false-tax-returns-part-nationwide-abusive-trust-tax",
           "date": "2026-12-08"
         },
         {
           "title_en": "U.S. Seizes More than 468,000 Kilograms of Meth Precursor Chemicals Sent from China Destined for Mexican Drug Cartels Following Homeland Security Task Force Investigation",
-          "title_ko": "미 당국, 국토안보 합동수사로 중국발 멕시코 마약 카르텔행 필로폰 원료 물질 46만 8천여 킬로그램 압수",
+          "title_ko": "미국 국토안보부 특별수사팀의 수사 결과, 중국에서 멕시코 마약 카르텔로 발송된 468,000kg 이상의 메스암페타민 전구체 화학물질을 압수하다",
           "url": "https://www.justice.gov/opa/pr/us-seizes-more-468000-kilograms-meth-precursor-chemicals-sent-china-destined-mexican-drug",
           "date": "2026-12-08"
         },
         {
           "title_en": "Justice Department Sues the State of Washington Over Federal Law Enforcement Mask Ban and Sanctuary-Style Laws",
-          "title_ko": "미 법무부, 연방 사법경찰 마스크 착용 금지 및 피난처 법안 관련 워싱턴주 제소",
+          "title_ko": "미 법무부, 연방 법 집행 기관의 마스크 착용 금지 및 이민자 보호 도시(Sanctuary City) 관련 법률과 관련해 워싱턴주를 상대로 소송 제기",
           "url": "https://www.justice.gov/opa/pr/justice-department-sues-state-washington-over-federal-law-enforcement-mask-ban-and-sanctuary",
           "date": "2026-12-08"
         },
         {
           "title_en": "Chemical Company Pleads Guilty and Is Sentenced for Years of Environmental Crimes Committed at Multiple Locations",
-          "title_ko": "화학업체, 여러 사업장에서 수년간 자행한 환경 범죄 유죄 인정 및 유죄 판결 선고",
+          "title_ko": "화학 기업이 여러 지역에서 수년간 저지른 환경 범죄에 대해 유죄를 인정하고 유죄 판결을 받음",
           "url": "https://www.justice.gov/opa/pr/chemical-company-pleads-guilty-and-sentenced-years-environmental-crimes-committed-multiple",
           "date": "2026-12-08"
         },
         {
           "title_en": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
-          "title_ko": "미국 첨단기술의 중국 불법 유출 공모 혐의로 피고인 3명 추가 기소",
+          "title_ko": "미국 기술을 중국으로 유출하기 위한 공모 혐의로 3명의 피고인이 대체 기소장에 기소됨",
           "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
           "date": "2026-12-08"
         },
         {
           "title_en": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
-          "title_ko": "펜실베이니아주 여성, 미네소타주 메디케이드 주거 지원 프로그램 대상 사기 혐의 유죄 인정",
+          "title_ko": "펜실베이니아주 여성이 미네소타주 메디케이드 주택 서비스 프로그램 사기 혐의를 인정하다",
           "url": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "Two High Ranking Members of the United Cartels Charged with Drug Trafficking and Firearms Offenses as Part of Homeland Security Task Force Initiative",
-          "title_ko": "카르텔레스 우니도스 고위 간부 2명, 국토안보 합동수사팀 작전으로 마약 밀매 및 총기 범죄 혐의 기소",
-          "url": "https://www.justice.gov/opa/pr/two-high-ranking-members-united-cartels-charged-drug-trafficking-and-firearms-offenses-part",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "Washington Return Preparer Indicted for Conspiracy and Preparing False Tax Returns",
-          "title_ko": "워싱턴주 세무대리인, 허위 세무신고서 작성 및 공모 혐의로 기소",
-          "url": "https://www.justice.gov/opa/pr/washington-return-preparer-indicted-conspiracy-and-preparing-false-tax-returns",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "31 Foreign Nationals, Including Illegal Aliens, Indicted in $730M ACA Enrollment Fraud Scheme",
-          "title_ko": "불법체류자 포함 외국인 31명, 7억 3,000만 달러 규모 오바마케어 부정 등록 사기 혐의로 기소",
-          "url": "https://www.justice.gov/opa/pr/31-foreign-nationals-including-illegal-aliens-indicted-730m-aca-enrollment-fraud-scheme",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "Colorado Man Convicted of Multiple Child Sexual Abuse Material Offenses, Including Production of SI-Generated Material",
-          "title_ko": "콜로라도주 남성, 합성 이미지 제작 등 다수의 아동 성착취물 범죄 혐의로 유죄 평결",
-          "url": "https://www.justice.gov/opa/pr/colorado-man-convicted-multiple-child-sexual-abuse-material-offenses-including-production-si",
           "date": "2026-12-07"
         }
       ],
@@ -259,7 +235,7 @@
       "items": [
         {
           "title_en": "Interior Appoints Five Indian Probate Judges to Accelerate Resolution of Probate Cases",
-          "title_ko": "미 내무부, 유언검인 사건 신속 처리 위해 인디언 유언검인 판사 5명 임명",
+          "title_ko": "미국 내무부, 유언 검인 사건의 신속한 해결을 위해 인도계 유언 검인 판사 5명 임명",
           "url": "https://www.doi.gov/pressreleases/interior-appoints-five-indian-probate-judges-accelerate-resolution-probate-cases",
           "date": "2026-12-04"
         }
@@ -329,7 +305,7 @@
       "items": [
         {
           "title_en": "Energy Department Releases National Petroleum Council Recommendations to Improve Natural Gas Storage and Produced Water Management",
-          "title_ko": "미국 에너지부, 천연가스 저장 및 생산수 관리를 개선하기 위한 미국 석유위원회(NPC)의 권고안 발표",
+          "title_ko": "미국 에너지부, 천연가스 저장 및 생산수 관리를 개선하기 위한 미국 석유위원회(National Petroleum Council)의 권고안 발표",
           "url": "https://www.energy.gov/articles/energy-department-releases-national-petroleum-council-recommendations-improve-natural-gas",
           "date": "2026-12-07"
         }
@@ -353,64 +329,64 @@
       "list_url": "https://www.dhs.gov/news-releases",
       "items": [
         {
+          "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Sexual Predators",
+          "title_ko": "최악 중의 최악: ICE가 살인범, 소아성애자, 성범죄자를 체포하다",
+          "url": "https://www.dhs.gov/news/2026/12/09/worst-worst-ice-arrests-murderers-pedophiles-and-sexual-predators",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "SANCTUARY INSANITY: DHS Condemns Governor Spanberger and Fairfax County, Virginia Sanctuary Politicians for RELEASING Illegal Alien Child Rapist from Jail",
+          "title_ko": "범죄자 보호 정책의 광기: 국토안보부, 불법 이민자 아동 성폭행범을 감옥에서 석방한 버지니아주 페어팩스 카운티의 스판버거 주지사와 범죄자 보호 정책을 지지하는 정치인들을 비난",
+          "url": "https://www.dhs.gov/news/2026/12/09/sanctuary-insanity-dhs-condemns-governor-spanberger-and-fairfax-county-virginia",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "Illegal Alien Arrested with Firearms After Obama-Appointed Judge Ordered Him Released from ICE Custody",
+          "title_ko": "오바마가 임명한 판사가 이민국 구금에서 석방을 명령한 후 총기를 소지한 불법 이민자가 체포됨",
+          "url": "https://www.dhs.gov/news/2026/12/09/illegal-alien-arrested-firearms-after-obama-appointed-judge-ordered-him-released",
+          "date": "2026-12-09"
+        },
+        {
+          "title_en": "STICKY BANDIT: ICE Lodges Detainer for Illegal Alien Charged with More Than 20 Jewelry Robberies in Washington, D.C.",
+          "title_ko": "끈질긴 강도: 워싱턴 D.C.에서 20건 이상의 보석류 강도 혐의를 받는 불법 이민자를 ICE가 구금했습니다.",
+          "url": "https://www.dhs.gov/news/2026/12/09/sticky-bandit-ice-lodges-detainer-illegal-alien-charged-more-20-jewelry-robberies",
+          "date": "2026-12-09"
+        },
+        {
           "title_en": "WORST OF THE WORST: ICE Arrests Violent Assailants, Drug Traffickers, and Alien Smugglers",
-          "title_ko": "[최악 중의 최악] 미 이민세관단속국, 폭력범·마약 밀매범·밀입국 알선범 무더기 검거",
+          "title_ko": "최악 중의 최악: ICE가 폭력적인 공격자, 마약 밀매자, 불법 이민자 밀입국자를 체포하다",
           "url": "https://www.dhs.gov/news/2026/12/08/worst-worst-ice-arrests-violent-assailants-drug-traffickers-and-alien-smugglers",
           "date": "2026-12-08"
         },
         {
           "title_en": "WOW.DHS.GOV: To Mark One Year Since Launch of Worst of the Worst Website, DHS Adds Another 5,000 Illegal Aliens to Site",
-          "title_ko": "미 국토안보부, '최악 중의 최악' 웹사이트 개설 1주년 맞아 불법체류자 5천 명 추가 공개",
+          "title_ko": "WOW.DHS.GOV: '최악 중의 최악' 웹사이트 개설 1주년을 맞아 국토안보부(DHS)가 해당 사이트에 불법 이민자 5,000명을 추가로 게시",
           "url": "https://www.dhs.gov/news/2026/12/08/wowdhsgov-mark-one-year-launch-worst-worst-website-dhs-adds-another-5000-illegal",
           "date": "2026-12-08"
         },
         {
           "title_en": "Homeland Security Task Force Investigation Results in Seizure of 468,000 Kilograms of Meth Precursor in Major Disruption to Mexican Cartels",
-          "title_ko": "국토안보 태스크포스 수사로 필로폰 원료 46만 8천kg 압수… 멕시코 카르텔에 큰 타격",
+          "title_ko": "국토안보 특별수사팀, 멕시코 카르텔에 큰 타격을 주며 메스암페타민 전구체 468,000kg 압수",
           "url": "https://www.dhs.gov/news/2026/12/08/homeland-security-task-force-investigation-results-seizure-468000-kilograms-meth",
           "date": "2026-12-08"
         },
         {
           "title_en": "ICE Demands Accountability for Unauthorized Disclosure of Sealed Court Records",
-          "title_ko": "미 이민세관단속국, 비공개 법원 기록 무단 유출에 대한 철저한 책임 규명 촉구",
+          "title_ko": "ICE, 비공개 법원 기록의 무단 공개에 대한 책임 추궁 요구",
           "url": "https://www.dhs.gov/news/2026/12/08/ice-demands-accountability-unauthorized-disclosure-sealed-court-records",
           "date": "2026-12-08"
         },
         {
           "title_en": "BEST OF THE BEST: Heroic Off-Duty ICE Officer Saves Multiple Lives Following Fatal Shooting in Texas",
-          "title_ko": "[최고 중의 최고] 비번이던 미 이민세관단속국 요원, 텍사스주 총격 현장에서 영웅적으로 다수 생명 구해",
+          "title_ko": "최고 중의 최고: 텍사스에서 발생한 총격 사건 이후 여러 명의 생명을 구한 영웅적인 비번 ICE 요원",
           "url": "https://www.dhs.gov/news/2026/12/08/best-best-heroic-duty-ice-officer-saves-multiple-lives-following-fatal-shooting",
           "date": "2026-12-08"
         },
         {
           "title_en": "ICE, CBP, and Local Law Enforcement Apprehend French Alien Charged with Murder After Nearly Beheading Woman in Front of Children’s Center",
-          "title_ko": "미 이민세관단속국·세관국경보호국·현지 경찰, 아동센터 앞 엽기적 살인 혐의 프랑스인 검거",
+          "title_ko": "ICE, CBP 및 현지 사법당국, 아동 센터 앞에서 여성을 거의 참수할 뻔한 혐의로 기소된 프랑스 국적 외국인 체포",
           "url": "https://www.dhs.gov/news/2026/12/08/ice-cbp-and-local-law-enforcement-apprehend-french-alien-charged-murder-after",
           "date": "2026-12-08"
-        },
-        {
-          "title_en": "ICE Lodges Detainer for Illegal Alien Charged in Killing of Police Chief in Minnesota",
-          "title_ko": "미 이민세관단속국, 미네소타주 경찰서장 살해 혐의 불법체류자에 구금 인도 요구서 발부",
-          "url": "https://www.dhs.gov/news/2026/12/07/ice-lodges-detainer-illegal-alien-charged-killing-police-chief-minnesota",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "WORST OF THE WORST: ICE Arrests Pedophiles, Sex Traffickers, and Violent Assailants Over the Weekend",
-          "title_ko": "[최악 중의 최악] 미 이민세관단속국, 주말 동안 소아성애자·인신매매범·폭력범 집중 검거",
-          "url": "https://www.dhs.gov/news/2026/12/07/worst-worst-ice-arrests-pedophiles-sex-traffickers-and-violent-assailants-over",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "DEPORTED: ICE Removes Illegal Alien from Jamaica Convicted of Murder in New York",
-          "title_ko": "[강제추방] 미 이민세관단속국, 뉴욕서 살인 혐의로 유죄 판결받은 자메이카 국적 불법체류자 본국 송환",
-          "url": "https://www.dhs.gov/news/2026/12/07/deported-ice-removes-illegal-alien-jamaica-convicted-murder-new-york",
-          "date": "2026-12-07"
-        },
-        {
-          "title_en": "Dominican Alien Admitted Under Obama Kills Decorated NYPD Detective While Driving a Semi-Truck Under the Influence",
-          "title_ko": "오바마 행정부 때 입국한 도미니카공화국 국적자, 음주 대형 트럭 몰다 훈장 수훈 NYPD 형사 사망케 해",
-          "url": "https://www.dhs.gov/news/2026/12/07/dominican-alien-admitted-under-obama-kills-decorated-nypd-detective-while-driving",
-          "date": "2026-12-07"
         }
       ],
       "note": ""
@@ -423,40 +399,40 @@
       "list_url": "https://news.va.gov/",
       "items": [
         {
+          "title_en": "VACCC Education and Claims/Benefits",
+          "title_ko": "VACCC 교육 및 청구/보험급여",
+          "url": "https://discover.va.gov/events/vaccc-education-and-claims-benefits/",
+          "date": "2026-12-11"
+        },
+        {
           "title_en": "Land O’Lakes Veteran Town Hall",
-          "title_ko": "랜드오레이크스 재향군인 타운홀 미팅",
+          "title_ko": "Land O’Lakes 재향군인 타운홀 미팅",
           "url": "https://discover.va.gov/events/land-olakes-veteran-town-hall/",
           "date": "2026-12-10"
         },
         {
-          "title_en": "Manzano Mesa Multigenerational Center Outreach Event",
-          "title_ko": "만사노 메사 세대 간 교류 센터 아웃리치 행사",
-          "url": "https://discover.va.gov/events/manzano-mesa-multigenerational-center-outreach-event-3/",
-          "date": "2026-12-09"
+          "title_en": "Montrose Veterans Healthcare Expo",
+          "title_ko": "몬트로즈 재향군인 의료 박람회",
+          "url": "https://discover.va.gov/events/montrose-veterans-healthcare-expo/",
+          "date": "2026-12-10"
         },
         {
-          "title_en": "Chassell Veteran Town Hall",
-          "title_ko": "채셀 재향군인회관",
-          "url": "https://discover.va.gov/events/chassell-veteran-town-hall/",
-          "date": "2026-12-09"
+          "title_en": "Cookies & Cocoa with Santa",
+          "title_ko": "산타와 함께하는 쿠키 & 코코아 파티",
+          "url": "https://discover.va.gov/events/cookies-cocoa-with-santa/",
+          "date": "2026-12-10"
         },
         {
-          "title_en": "Eagle Harbor Veteran Town Hall",
-          "title_ko": "이글하버 재향군인 타운홀",
-          "url": "https://discover.va.gov/events/eagle-harbor-veteran-town-hall/",
-          "date": "2026-12-09"
+          "title_en": "Winter Wonderland Holiday Celebration",
+          "title_ko": "윈터 원더랜드 연말연시 축제",
+          "url": "https://discover.va.gov/events/winter-wonderland-holiday-celebration/",
+          "date": "2026-12-10"
         },
         {
-          "title_en": "Veteran Connect Civic Center Library San Rafael",
-          "title_ko": "베테랑 커넥트 시빅 센터 도서관 샌 라파엘",
-          "url": "https://discover.va.gov/events/veteran-connect-civic-center-library-san-rafael/",
-          "date": "2026-12-09"
-        },
-        {
-          "title_en": "South Range Veteran Town Hall",
-          "title_ko": "사우스레인지 재향군인회관",
-          "url": "https://discover.va.gov/events/south-range-veteran-town-hall/",
-          "date": "2026-12-09"
+          "title_en": "Veterans Town Hall and Resource Fair",
+          "title_ko": "재향군인 타운홀 미팅 및 자원 박람회",
+          "url": "https://discover.va.gov/events/veterans-town-hall-and-resource-fair/",
+          "date": "2026-12-10"
         }
       ],
       "note": ""
@@ -475,8 +451,8 @@
     "gemini_key_present": true,
     "gemini_model": "gemini-3.8-flash",
     "gemini_translate_batches": {
-      "translate_ok": 6,
-      "translate_fail": 2
+      "translate_ok": 0,
+      "translate_fail": 8
     },
     "last_gemini_error": "summary: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://ai.dev/rate-limit. \\n* Quota exceede"
   }
