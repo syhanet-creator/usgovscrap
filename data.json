@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 00:10:39",
+  "generated_at": "2026-12-19 00:05:12",
   "period_days": 7,
   "translation_available": true,
   "agencies": [
@@ -11,8 +11,14 @@
       "list_url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
       "items": [
         {
+          "title_en": "Presidential Message on Wright Brothers Day",
+          "title_ko": "라이트 형제의 날 기념 대통령 메시지",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+          "date": "2026-12-17"
+        },
+        {
           "title_en": "Congressional Bill H.R. 185 Vetoed",
-          "title_ko": "하원 법안 H.R. 185 거부권 행사",
+          "title_ko": "연방 하원 법안 H.R. 185 거부권 행사",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-185-vetoed/",
           "date": "2026-12-16"
         },
@@ -24,50 +30,44 @@
         },
         {
           "title_en": "First Lady Melania Trump Secures Historic Legislative Victory as Fostering the Future Act Becomes Federal Law",
-          "title_ko": "'미래 육성법' 연방법 제정으로 멜라니아 트럼프 여사 역사적 입법 승리 거둬",
+          "title_ko": "멜라니아 트럼프 여사, '미래 육성법' 연방법 제정으로 역사적 입법 성과 달성",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-secures-historic-legislative-victory-as-fostering-the-future-act-becomes-federal-law/",
           "date": "2026-12-16"
         },
         {
           "title_en": "Presidential Message on Bill of Rights Day",
-          "title_ko": "권리장전의 날 대통령 메시지",
+          "title_ko": "권리장전의 날 기념 대통령 메시지",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-bill-of-rights-day/",
           "date": "2026-12-15"
         },
         {
           "title_en": "First Lady Melania Trump’s Fostering the Future Together’s G20 Leaders’ Summit Features Private Sector Tech Companies: Google, Zoom, Intel",
-          "title_ko": "멜라니아 트럼프 여사의 '함께 미래를 육성하기' G20 정상회의 행사, 구글·줌·인텔 등 민간 기술 기업 참여",
+          "title_ko": "멜라니아 트럼프 여사의 '함께 미래를 육성하기' G20 정상회의 행사, 민간 기술 기업 구글·줌·인텔 참여",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trumps-fostering-the-future-togethers-g20-leaders-summit-features-private-sector-tech-companies-google-zoom-intel/",
           "date": "2026-12-15"
         },
         {
           "title_en": "Joint Statement on an Agreement Between the United States of America and the Socialist Republic of Viet Nam on Reciprocal, Fair, and Balanced Trade",
-          "title_ko": "미합중국과 베트남 사회주의 공화국 간 상호적·공정·균형 무역 협정에 관한 공동성명",
+          "title_ko": "미합중국과 베트남사회주의공화국 간 상호적·공정·균형 무역 협정에 관한 공동성명",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/joint-statement-on-an-agreement-between-the-united-states-of-america-and-the-socialist-republic-of-viet-nam-on-reciprocal-fair-and-balanced-trade/",
           "date": "2026-12-14"
         },
         {
           "title_en": "First Lady Melania Trump and IAEA Partner to Advance Nuclear Technology Education for Peaceful Purposes",
-          "title_ko": "멜라니아 트럼프 여사 및 IAEA, 평화적 목적의 원자력 기술 교육 증진 위해 협력",
+          "title_ko": "멜라니아 트럼프 여사와 국제원자력기구, 평화적 목적의 원자력 기술 교육 증진을 위해 협력",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-and-iaea-partner-to-advance-nuclear-technology-education-for-peaceful-purposes/",
           "date": "2026-12-14"
         },
         {
           "title_en": "Presidential Message on the 390th Birthday of the National Guard",
-          "title_ko": "주방위군 창설 390주년 대통령 메시지",
+          "title_ko": "주방위군 창설 390주년 기념 대통령 메시지",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-390th-birthday-of-the-national-guard/",
           "date": "2026-12-13"
         },
         {
           "title_en": "Congressional Bill H.R. 1520 Signed into Law",
-          "title_ko": "하원 법안 H.R. 1520 최종 서명으로 법제화",
+          "title_ko": "연방 하원 법안 H.R. 1520 법안 서명 공포",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-1520-signed-into-law/",
-          "date": "2026-12-12"
-        },
-        {
-          "title_en": "Presidential Message on the Feast of Our Lady of Guadalupe",
-          "title_ko": "과달루페의 성모 축일 대통령 메시지",
-          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-feast-of-our-lady-of-guadalupe/",
           "date": "2026-12-12"
         }
       ],
@@ -90,44 +90,50 @@
       "list_url": "https://home.treasury.gov/news/press-releases",
       "items": [
         {
+          "title_en": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
+          "title_ko": "미 금융범죄단속네트워크 분석 결과, 신원 관련 의심 거래 규모 3,190억 달러에 달해",
+          "url": "https://home.treasury.gov/news/press-releases/sb0718/",
+          "date": "2026-12-18"
+        },
+        {
           "title_en": "Treasury Announces Draft IRA Provider Criteria For TrumpIRA.gov",
-          "title_ko": "재무부, TrumpIRA.gov의 개인퇴직계좌(IRA) 제공기관 기준(안) 발표",
+          "title_ko": "미 재무부, 'TrumpIRA.gov' 개인퇴직계좌(IRA) 사업자 기준 초안 발표",
           "url": "https://home.treasury.gov/news/press-releases/sb0717/",
           "date": "2026-12-16"
         },
         {
           "title_en": "Treasury Sanctions Corruption-Fueled Bahamian Drug Trafficking Network Threatening the United States",
-          "title_ko": "재무부, 미국을 위협하는 부패 연계 바하마 마약 밀매 조직 제재",
+          "title_ko": "미 재무부, 미국을 위협하는 바하마 부패 마약 밀매 조직 제재",
           "url": "https://home.treasury.gov/news/press-releases/sb0716/",
           "date": "2026-12-16"
         },
         {
           "title_en": "READOUT: Secretary Bessent’s Meeting with UK Chancellor of the Exchequer John Healey",
-          "title_ko": "[회담 결과] 베센트 재무장관, 존 힐리 영국 재무장관과 면담",
+          "title_ko": "베센트 재무장관, 존 힐리 영국 재무장관과 회담 결과",
           "url": "https://home.treasury.gov/news/press-releases/sb0715/",
           "date": "2026-12-16"
         },
         {
           "title_en": "READOUT: Secretary Bessent’s Meeting with French President Emmanuel Macron",
-          "title_ko": "[회담 결과] 베센트 재무장관, 에마뉘엘 마크롱 프랑스 대통령과 면담",
+          "title_ko": "베센트 재무장관, 에마뉘엘 마크롱 프랑스 대통령과 회담 결과",
           "url": "https://home.treasury.gov/news/press-releases/sb0714/",
           "date": "2026-12-16"
         },
         {
           "title_en": "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo",
-          "title_ko": "[회담 결과] 베센트 재무장관, 루이스 카푸토 아르헨티나 경제장관과 면담",
+          "title_ko": "베센트 재무장관, 루이스 카푸토 아르헨티나 경제장관과 회담 결과",
           "url": "https://home.treasury.gov/news/press-releases/sb0713/",
           "date": "2026-12-15"
         },
         {
           "title_en": "Treasury International Capital Data for October",
-          "title_ko": "재무부, 10월 국제자본(TIC) 통계 발표",
+          "title_ko": "미 재무부, 10월 국제자본통계(TIC) 데이터 발표",
           "url": "https://home.treasury.gov/news/press-releases/sb0712/",
           "date": "2026-12-15"
         },
         {
           "title_en": "Treasury Targets Enablers of Human Trafficking and Scam Compounds",
-          "title_ko": "재무부, 인신매매 및 사기 범죄 단지 조력자 제재",
+          "title_ko": "미 재무부, 인신매매 및 사기 범죄 단지 조력 세력 제재",
           "url": "https://home.treasury.gov/news/press-releases/sb0711/",
           "date": "2026-12-15"
         }
@@ -142,22 +148,22 @@
       "list_url": "https://www.war.gov/News/Releases/",
       "items": [
         {
+          "title_en": "Transportation Challenges Complicated Revolutionary War Efforts",
+          "title_ko": "미 독립전쟁 수행에 걸림돌이 된 수송 난관",
+          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4617188/transportation-challenges-complicated-revolutionary-war-efforts/",
+          "date": "2026-12-18"
+        },
+        {
           "title_en": "The Last Ride: Guard's Only Caisson Platoon Honors Fallen",
-          "title_ko": "마지막 여정: 주방위군 유일의 운구소대, 전몰장병을 기리다",
+          "title_ko": "마지막 여정: 전사자를 기리는 주방위군 유일의 포차 소대",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4677325/the-last-ride-guards-only-caisson-platoon-honors-fallen/",
           "date": "2026-12-14"
         },
         {
           "title_en": "Medal of Honor Monday: Army 1st Lt. John Robert Fox",
-          "title_ko": "명예훈장 월요일: 존 로버트 폭스 육군 중위",
+          "title_ko": "이주의 명예훈장: 육군 존 로버트 폭스 중위",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4623029/medal-of-honor-monday-army-1st-lt-john-robert-fox/",
           "date": "2026-12-14"
-        },
-        {
-          "title_en": "Freedom Trains, Trucks Inspire Celebration of Nation's Independence",
-          "title_ko": "자유의 열차와 트럭, 독립기념일 축하 분위기 북돋워",
-          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4611110/freedom-trains-trucks-inspire-celebration-of-nations-independence/",
-          "date": "2026-12-11"
         }
       ],
       "note": ""
@@ -170,76 +176,76 @@
       "list_url": "https://www.justice.gov/news",
       "items": [
         {
+          "title_en": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+          "title_ko": "로스앤젤레스 거주 여성, 900만 달러 규모 메디케어 대상 진단검사 사기 혐의 유죄 인정",
+          "url": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Two Charged in $21M Tax Refund Fraud Scheme",
+          "title_ko": "2,100만 달러 규모 세금 환급 사기 혐의로 2명 기소",
+          "url": "https://www.justice.gov/opa/pr/two-charged-21m-tax-refund-fraud-scheme",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Justice Department and Education Department Secure Agreement Reforming Special School District of St. Louis’s Seclusion and Restraint Practices",
+          "title_ko": "미 법무부와 교육부, 세인트루이스 특수학구 격리 및 신체적 제지 관행 개선 합의 도출",
+          "url": "https://www.justice.gov/opa/pr/justice-department-and-education-department-secure-agreement-reforming-special-school",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Senegalese Businessman Pleads Guilty to Bribing Foreign Government Official for Lucrative Land Grant",
+          "title_ko": "세네갈 사업가, 수익성 높은 토지 양도 대가로 외국 정부 공무원에게 뇌물 공여 혐의 인정",
+          "url": "https://www.justice.gov/opa/pr/senegalese-businessman-pleads-guilty-bribing-foreign-government-official-lucrative-land",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Virginia Man Pleads Guilty to Helping Steal Kuwaiti Government Health Care Funds",
+          "title_ko": "버지니아주 남성, 쿠웨이트 정부 의료기금 편취 방조 혐의 유죄 인정",
+          "url": "https://www.justice.gov/opa/pr/virginia-man-pleads-guilty-helping-steal-kuwaiti-government-health-care-funds",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Washington State Man Sentenced for Receipt and Distribution of Child Sexual Abuse Material",
+          "title_ko": "워싱턴주 남성, 아동 성착취물 수령 및 배포 혐의로 징역형 선고",
+          "url": "https://www.justice.gov/opa/pr/washington-state-man-sentenced-receipt-and-distribution-child-sexual-abuse-material",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Minnesota Man Pleads Guilty to Receipt and Possession of Child Sexual Abuse Material",
+          "title_ko": "미네소타주 남성, 아동 성착취물 수령 및 소지 혐의 유죄 인정",
+          "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-receipt-and-possession-child-sexual-abuse-material",
+          "date": "2026-12-18"
+        },
+        {
           "title_en": "Russian National Sentenced to Over 8 Years in Federal Prison for Cyberattacks on Oil and Gas Infrastructure, Fraud and ID Theft",
-          "title_ko": "석유·가스 인프라 사이버 공격, 사기 및 신분 도용 혐의 러시아인에게 연방 교도소 8년 이상 징역형 선고",
+          "title_ko": "러시아 국적자, 석유·가스 인프라 사이버 공격 및 사기·신원 도용 혐의로 연방 교도소 8년형 이상 선고",
           "url": "https://www.justice.gov/opa/pr/russian-national-sentenced-over-8-years-federal-prison-cyberattacks-oil-and-gas",
           "date": "2026-12-17"
         },
         {
           "title_en": "Agreement Reached Addressing Unlawful Detention in Louisiana",
-          "title_ko": "루이지애나주 내 불법 구금 문제 해결을 위한 합의 도출",
+          "title_ko": "루이지애나주 내 불법 구금 문제 해결을 위한 합의 타결",
           "url": "https://www.justice.gov/opa/pr/agreement-reached-addressing-unlawful-detention-louisiana",
           "date": "2026-12-17"
         },
         {
           "title_en": "Environmental Crimes Bulletin – October 2026",
-          "title_ko": "환경 범죄 소식지 – 2026년 10월호",
+          "title_ko": "환경범죄 소식지 – 2026년 10월",
           "url": "https://www.justice.gov/enrd/blog/environmental-crimes-bulletin-october-2026",
           "date": "2026-12-17"
         },
         {
           "title_en": "3 Illegal Aliens from Mexico Sentenced for International Conspiracy to Smuggle Aliens from Canada into the United States",
-          "title_ko": "캐나다발 대미 밀입국 국제 공모 혐의 멕시코 국적 불법체류자 3명에게 징역형 선고",
+          "title_ko": "캐나다발 미국 밀입국 공모 혐의 멕시코 국적 불법체류자 3명에게 징역형 선고",
           "url": "https://www.justice.gov/opa/pr/3-illegal-aliens-mexico-sentenced-international-conspiracy-smuggle-aliens-canada-united",
           "date": "2026-12-17"
         },
         {
           "title_en": "Justice Department and Federal Trade Commission Issue Joint Statement on the HSR Reportability of Reverse Acquihires",
-          "title_ko": "미 법무부 및 연방거래위원회, '역인재영입'의 HSR 사전신고 의무에 관한 공동 성명 발표",
+          "title_ko": "법무부 및 연방거래위원회, 역인재인수 방식에 대한 HSR 신고 대상 여부 공동성명 발표",
           "url": "https://www.justice.gov/opa/pr/justice-department-and-federal-trade-commission-issue-joint-statement-hsr-reportability",
           "date": "2026-12-17"
-        },
-        {
-          "title_en": "North Carolina Man Sentenced to 4 Years in Prison for Distributing Videos Depicting Monkey Torture and Mutilation",
-          "title_ko": "원숭이 고문 및 훼손 영상 유포한 노스캐롤라이나주 남성에게 징역 4년 선고",
-          "url": "https://www.justice.gov/opa/pr/north-carolina-man-sentenced-4-years-prison-distributing-videos-depicting-monkey-torture-and",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Greek Shipping Company Sentenced to Pay $2 Million Fine for Concealing Discharges of Oily Waste into Ocean",
-          "title_ko": "해양 폐유 유출 은폐한 그리스 해운사에 벌금 200만 달러 선고",
-          "url": "https://www.justice.gov/opa/pr/greek-shipping-company-sentenced-pay-2-million-fine-concealing-discharges-oily-waste-ocean",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Marathon Pipe Line Agrees to Pay More Than $7M Penalty for Pipeline Ruptures in Illinois and Indiana and Take Action to Prevent Future Discharges",
-          "title_ko": "마라톤 파이프라인, 일리노이 및 인디애나 송유관 파열 사고로 700만 달러 이상 벌금 납부 및 재발 방지 조치 합의",
-          "url": "https://www.justice.gov/opa/pr/marathon-pipe-line-agrees-pay-more-7m-penalty-pipeline-ruptures-illinois-and-indiana-and",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Former U.S. Marine Corps Pilot Extradited to the United States to Face Charges for Providing Defense Services to the Chinese Military",
-          "title_ko": "중국군에 국방 서비스 제공 혐의 전직 미 해병대 조종사, 미국으로 범죄인 인도",
-          "url": "https://www.justice.gov/opa/pr/former-us-marine-corps-pilot-extradited-united-states-face-charges-providing-defense",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Block Inc. Agrees to $964M Penalty Following Anti-Money Laundering Compliance Failures That Resulted in Widespread Illicit Activity on Cash App",
-          "title_ko": "블록, 캐시앱 내 불법 행위 방치한 자금세탁방지 규정 위반으로 과징금 9억 6,400만 달러 납부 합의",
-          "url": "https://www.justice.gov/opa/pr/block-inc-agrees-964m-penalty-following-anti-money-laundering-compliance-failures-resulted",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Former Operator of Minnesota-Based Money Transmitter Pleads Guilty to Laundering Drug Proceeds for Notorious Mexican Cartel Following Homeland Security Task Force Investigation",
-          "title_ko": "국토안보 합동수사반 수사 결과, 멕시코 카르텔 마약 대금 세탁한 미네소타 송금업체 전 운영자 유죄 인정",
-          "url": "https://www.justice.gov/opa/pr/former-operator-minnesota-based-money-transmitter-pleads-guilty-laundering-drug-proceeds",
-          "date": "2026-12-17"
-        },
-        {
-          "title_en": "Justice Department Opens Investigations of Passaic and Paterson Police Departments Regarding Alleged Unconstitutional Permit Delays",
-          "title_ko": "미 법무부, 위헌적 총기 허가 지연 의혹과 관련해 퍼세이익 및 패터슨 경찰국 조사 착수",
-          "url": "https://www.justice.gov/opa/pr/justice-department-opens-investigations-passaic-and-paterson-police-departments-regarding",
-          "date": "2026-12-16"
         }
       ],
       "note": ""
@@ -259,21 +265,9 @@
         },
         {
           "title_en": "Interior Department Announces 2027 Fee-Free Days at National Parks for U.S. Residents",
-          "title_ko": "미 내무부, 미국 거주자 대상 2027년 국립공원 무료입장의 날 발표",
+          "title_ko": "미 내무부, 미국 거주자 대상 2027년 국립공원 무료 입장일 발표",
           "url": "https://www.doi.gov/pressreleases/interior-department-announces-2027-fee-free-days-national-parks-us-residents",
           "date": "2026-12-14"
-        },
-        {
-          "title_en": "Interior Announces Major Investment to Rehabilitate Mount Vernon Trail",
-          "title_ko": "미 내무부, 마운트버넌 트레일 복원을 위한 대규모 투자 발표",
-          "url": "https://www.doi.gov/pressreleases/interior-announces-major-investment-rehabilitate-mount-vernon-trail",
-          "date": "2026-12-11"
-        },
-        {
-          "title_en": "Interior Announces Establishment of ﻿ ﻿Coltsville National Historical Park",
-          "title_ko": "미 내무부, 콜츠빌 국립역사공원 지정 발표",
-          "url": "https://www.doi.gov/pressreleases/interior-announces-establishment-coltsville-national-historical-park",
-          "date": "2026-12-11"
         }
       ],
       "note": ""
@@ -340,10 +334,10 @@
       "list_url": "https://www.energy.gov/news",
       "items": [
         {
-          "title_en": "Register Today: 2027 Alternative Fuels and Feedstocks Office Peer Review Meeting",
-          "title_ko": "오늘 등록하기: 2027년 대체 연료 및 원료 사무국 동료 평가 회의",
-          "url": "https://www.energy.gov/cmei/fuels/articles/register-today-2027-alternative-fuels-and-feedstocks-office-peer-review-meeting",
-          "date": "2026-12-17"
+          "title_en": "DOE’s MARVEL Microreactor Achieves Criticality at Idaho National Laboratory",
+          "title_ko": "미 에너지부 마블 마이크로원자로, 아이다호국립연구소에서 임계 달성",
+          "url": "https://www.energy.gov/ne/articles/does-marvel-microreactor-achieves-criticality-idaho-national-laboratory",
+          "date": "2026-12-18"
         }
       ],
       "note": ""
@@ -365,63 +359,63 @@
       "list_url": "https://www.dhs.gov/news-releases",
       "items": [
         {
+          "title_en": "ICE Arrests Violent Agitator Who Kicked ICE Officer in the Head During Legal Arrest",
+          "title_ko": "ICE, 적법한 체포 집행 중 단속 요원 머리 가격한 폭력 선동가 체포",
+          "url": "https://www.dhs.gov/news/2026/12/18/ice-arrests-violent-agitator-who-kicked-ice-officer-head-during-legal-arrest",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "Angel Family Advent: Christmas for Dalilah Coleman After Being Permanently Injured by an Illegal Alien Truck Driver",
+          "title_ko": "엔젤 패밀리 대림절: 불법체류 트럭 운전자로 인해 영구 장애 입은 덜릴라 콜먼의 크리스마스",
+          "url": "https://www.dhs.gov/news/2026/12/18/angel-family-advent-christmas-dalilah-coleman-after-being-permanently-injured",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Violent Assailants",
+          "title_ko": "최악의 흉악범들: ICE, 살인범·소아성애자·폭력 가해자 검거",
+          "url": "https://www.dhs.gov/news/2026/12/18/worst-worst-ice-arrests-murderers-pedophiles-and-violent-assailants",
+          "date": "2026-12-18"
+        },
+        {
+          "title_en": "DHS Condemns Mural Projected onto ICE Building in California Depicting Hanging ICE Officer",
+          "title_ko": "국토안보부, 캘리포니아 ICE 청사에 '교수형에 처해진 단속 요원' 영상 투사한 행위 강력 규탄",
+          "url": "https://www.dhs.gov/news/2026/12/18/dhs-condemns-mural-projected-ice-building-california-depicting-hanging-ice-officer",
+          "date": "2026-12-18"
+        },
+        {
           "title_en": "Angel Family Advent: Remembering Sarah Root",
-          "title_ko": "천사 가족 대림절: 사라 루트(Sarah Root)를 기억하며",
+          "title_ko": "엔젤 패밀리 대림절: 세라 루트를 추모하며",
           "url": "https://www.dhs.gov/news/2026/12/17/angel-family-advent-remembering-sarah-root",
           "date": "2026-12-17"
         },
         {
           "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Violent Assailants, and Alien Smugglers",
-          "title_ko": "최악 중의 최악: ICE가 살인범, 폭력적인 공격자 및 불법 이민자 밀입국자를 체포하다",
+          "title_ko": "최악의 흉악범들: ICE, 살인범·폭력 가해자·밀입국 브로커 검거",
           "url": "https://www.dhs.gov/news/2026/12/17/worst-worst-ice-arrests-murderers-violent-assailants-and-alien-smugglers",
           "date": "2026-12-17"
         },
         {
           "title_en": "ICE Arrests Haitian Illegal Alien Who Abandoned His Disabled Stepdaughter in a Moving Vehicle to Flee Law Enforcement",
-          "title_ko": "ICE, 법 집행 기관을 피해 달아나면서 장애가 있는 의붓딸을 달리는 차량에 버려둔 아이티 출신 불법 이민자를 체포하다",
+          "title_ko": "ICE, 단속 피해 달리는 차량에 장애인 의붓딸 유기하고 도주한 아이티 불법체류자 체포",
           "url": "https://www.dhs.gov/news/2026/12/17/ice-arrests-haitian-illegal-alien-who-abandoned-his-disabled-stepdaughter-moving",
           "date": "2026-12-17"
         },
         {
           "title_en": "ICE Lodges Detainers for Two Indian Illegal Aliens Arrested in $200 Million NVIDIA Chip Cargo Theft in Southern California",
-          "title_ko": "ICE, 캘리포니아주 남부에서 2억 달러 상당의 엔비디아 칩 화물 절도 사건으로 체포된 인도인 불법 이민자 2명에 대해 구금 명령 발부",
+          "title_ko": "ICE, 남부 캘리포니아 2억 달러 규모 엔비디아 칩 화물 절도 혐의 인도인 불법체류자 2명에 구금 요청서 발부",
           "url": "https://www.dhs.gov/news/2026/12/17/ice-lodges-detainers-two-indian-illegal-aliens-arrested-200-million-nvidia-chip",
           "date": "2026-12-17"
         },
         {
           "title_en": "ARRESTED: ICE Arrests Child Rapist Released by Sanctuary Politicians in Fairfax County, Virginia",
-          "title_ko": "체포: 버지니아주 페어팩스 카운티의 '피난처' 정치인들이 석방한 아동 성폭행범을 ICE가 체포",
+          "title_ko": "체포: ICE, 버지니아주 페어팩스 카운티 피난처 정책 정치인들이 석방한 아동 성폭행범 검거",
           "url": "https://www.dhs.gov/news/2026/12/17/arrested-ice-arrests-child-rapist-released-sanctuary-politicians-fairfax-county",
           "date": "2026-12-17"
         },
         {
           "title_en": "ICE Lodges Detainer Against Illegal Alien from Mexico After He Burns Down a Nursing Home",
-          "title_ko": "ICE, 양로원을 불태운 멕시코 출신 불법 이민자를 구금 조치",
+          "title_ko": "ICE, 요양원 전소시킨 멕시코 출신 불법체류자에 구금 요청서 발부",
           "url": "https://www.dhs.gov/news/2026/12/16/ice-lodges-detainer-against-illegal-alien-mexico-after-he-burns-down-nursing-home",
-          "date": "2026-12-16"
-        },
-        {
-          "title_en": "Angel Family Advent: Remembering Sheridan Gorman",
-          "title_ko": "천사 가족 대림절: 셰리던 고먼(Sheridan Gorman)을 기억하며",
-          "url": "https://www.dhs.gov/news/2026/12/16/angel-family-advent-remembering-sheridan-gorman",
-          "date": "2026-12-16"
-        },
-        {
-          "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Statutory Rapists, and Violent Assailants",
-          "title_ko": "최악 중의 최악: ICE가 살인범, 미성년자 성폭행범, 폭력적 가해자를 체포하다",
-          "url": "https://www.dhs.gov/news/2026/12/16/worst-worst-ice-arrests-murderers-statutory-rapists-and-violent-assailants",
-          "date": "2026-12-16"
-        },
-        {
-          "title_en": "DHS and DOJ Announce Lawsuit Against Sanctuary Politicians in Houston, Texas Over Executive Order Forbidding Local Cooperation with ICE",
-          "title_ko": "미 국토안보부(DHS)와 법무부(DOJ)가 텍사스주 휴스턴의 이민자 보호 도시 정치인들을 상대로 ICE(미국 이민국)와의 협력을 금지하는 행정명령과 관련해 소송을 제기한다고 발표",
-          "url": "https://www.dhs.gov/news/2026/12/16/dhs-and-doj-announce-lawsuit-against-sanctuary-politicians-houston-texas-over",
-          "date": "2026-12-16"
-        },
-        {
-          "title_en": "DHS Terminates Temporary Protected Status for Sudan",
-          "title_ko": "미 국토안보부(DHS), 수단에 대한 임시 보호 지위(TPS) 종료",
-          "url": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan",
           "date": "2026-12-16"
         }
       ],
@@ -435,40 +429,40 @@
       "list_url": "https://news.va.gov/",
       "items": [
         {
+          "title_en": "Veteran Connect Sharp Park Library Pacifica",
+          "title_ko": "퍼시피카 샤프파크 도서관, 참전용사 지원 프로그램 '베테랑 커넥트' 개최",
+          "url": "https://discover.va.gov/events/veteran-connect-sharp-park-library-pacifica-2/",
+          "date": "2027-01-05"
+        },
+        {
           "title_en": "Join the VA for the Annual Coney Island Polar Bear Plunge!",
-          "title_ko": "VA와 함께 코니 아일랜드 연례 북극곰 수영 대회에 참여하세요!",
+          "title_ko": "보훈부와 함께하는 연례 코니아일랜드 북극곰 입수 행사 안내",
           "url": "https://discover.va.gov/events/join-the-va-for-the-annual-coney-island-polar-bear-plunge/",
           "date": "2027-01-01"
         },
         {
           "title_en": "Three Square Food Pick-Up Event",
-          "title_ko": "Three Square Food 픽업 이벤트",
+          "title_ko": "쓰리스퀘어 식료품 나눔 행사 안내",
           "url": "https://discover.va.gov/events/three-square-food-pick-up-event/",
           "date": "2026-12-21"
         },
         {
+          "title_en": "Kapolei Community Outreach Event",
+          "title_ko": "카폴레이 지역사회 아웃리치 행사 개최",
+          "url": "https://discover.va.gov/events/kapolei-community-outreach-event/",
+          "date": "2026-12-19"
+        },
+        {
           "title_en": "Birmingham VA Health Care System Hiring Fair –  EMS Technicians · Work Leaders · Motor Vehicle Operators",
-          "title_ko": "버밍엄 재향군인 보건의료 시스템 채용 박람회 –  응급의료기사 · 작업 책임자 · 차량 운전자",
+          "title_ko": "버밍엄 보훈 의료시스템 채용 박람회 – EMS 기술자·작업 반장·차량 운전원",
           "url": "https://discover.va.gov/events/birmingham-va-health-care-system-hiring-fair-ems-technicians-%c2%b7-work-leaders-%c2%b7-motor-vehicle-operators/",
           "date": "2026-12-19"
         },
         {
           "title_en": "Wreaths Across America – Longmont, CO",
-          "title_ko": "미국 전역 화환 – 콜로라도주 롱몬트",
+          "title_ko": "콜로라도주 롱몬트 '리즈 어크로스 아메리카' 추모 화환 헌화 행사",
           "url": "https://discover.va.gov/events/wreaths-across-america-longmont-co/",
           "date": "2026-12-19"
-        },
-        {
-          "title_en": "Bedford VA Health Care System Facility Town Hall",
-          "title_ko": "베드퍼드 VA 의료 시스템 시설 타운홀 미팅",
-          "url": "https://discover.va.gov/events/bedford-va-health-care-system-facility-town-hall/",
-          "date": "2026-12-18"
-        },
-        {
-          "title_en": "Battle Standard Veterans and Family Game Night 5pm – Fri. Dec. 18, 2026",
-          "title_ko": "배틀 스탠다드 재향군인 및 가족 게임 나이트 오후 5시 – 2026년 12월 18일(금)",
-          "url": "https://discover.va.gov/events/battle-standard-veterans-and-family-game-night-5pm-fri-dec-18-2026/",
-          "date": "2026-12-18"
         }
       ],
       "note": ""
@@ -484,58 +478,57 @@
     }
   ],
   "ai_summary": {
-    "headline": "미국 연방정부는 양자 무역 협상과 불법 이민·금융 범죄에 대한 고강도 법 집행을 적극 추진하는 한편, 서부 토지 규제 완화 등 전방위적 행정 조치를 이어갔습니다.",
+    "headline": "백악관의 양자 무역협정 추진과 입법 성과 속에서 국토안보부의 불법체류 강력 단속과 재무부·법무부의 금융 및 범죄 대응이 두드러진 한 주였다.",
     "top_news": [
       {
-        "title": "콜롬비아·베트남과 상호주의 무역 협정 진전",
-        "detail": "백악관은 콜롬비아와 상호무역협정 프레임워크에 대한 공동성명을 발표하고, 베트남과 상호적·공정·균형 무역 협정에 합의했습니다.",
+        "title": "미국, 베트남 및 콜롬비아와 양자 무역 협력 본격화",
+        "detail": "백악관은 베트남과의 공정 무역 협정 및 콜롬비아와의 상호무역협정 프레임워크 공동성명을 잇달아 발표하며 양자 통상 협력을 확대했다.",
         "agencies": [
           "백악관"
         ]
       },
       {
-        "title": "국토안보부·법무부, 피난처 도시 대상 소송 및 강력 범죄 이민자 단속 강화",
-        "detail": "국토안보부와 법무부는 ICE와의 협력을 제한하는 텍사스주 휴스턴 정치인들을 상대로 소송을 제기했으며, 이민세관단속국(ICE)은 중대 범죄를 저지른 불법 이민자 체포 및 구금 조치를 잇달아 집행했습니다.",
+        "title": "재무부, 퇴직계좌 'TrumpIRA' 기준안 공개 및 대규모 금융범죄 단속",
+        "detail": "재무부는 TrumpIRA.gov 사업자 기준 초안을 마련하는 한편, 수천억 달러 규모의 신원 의심 거래를 적발하고 불법 마약·인신매매 조직에 대한 제재를 단행했다.",
         "agencies": [
-          "국토안보부",
-          "법무부"
+          "재무부"
         ]
       },
       {
-        "title": "법무부, 블록에 자금세탁방지 위반으로 9억 6,400만 달러 과징금 부과",
-        "detail": "법무부는 핀테크 기업 블록이 캐시앱 내 불법 행위를 방치해 자금세탁방지 규정을 위반한 혐의로 9억 6,400만 달러 규모의 과징금 납부에 합의했다고 밝혔습니다.",
+        "title": "국토안보부, 흉악범 및 불법체류자 집중 검거 공세",
+        "detail": "국토안보부 산하 이민세관단속국은 살인과 성범죄 등 중대 혐의 불법체류자를 체포하고 요원 공격 행위에 강력 대응 방침을 천명했다.",
         "agencies": [
-          "법무부"
+          "국토안보부"
         ]
       },
       {
-        "title": "내무부, 서부 목축업자 규제 대폭 완화",
-        "detail": "내무부는 서부 목축업자를 대상으로 획기적인 규제 완화를 단행하고 토지 건전성 기준을 일원화하는 조치를 발표했습니다.",
+        "title": "에너지부, 차세대 마블 마이크로원자로 임계 성공",
+        "detail": "에너지부는 아이다호국립연구소에서 마블 마이크로원자로의 임계 도달에 성공하며 소형 원자로 기술 개발의 진전을 알렸다.",
         "agencies": [
-          "내무부"
+          "에너지부"
         ]
       }
     ],
     "outlook": [
       {
+        "agency": "백악관",
+        "forecast": "베트남 및 콜롬비아와 공동성명을 채택함에 따라 향후 세부적인 통상 협정 체결을 위한 실무 논의를 가속화할 가능성이 있다.",
+        "basis": "미합중국과 베트남사회주의공화국 간 상호적·공정·균형 무역 협정에 관한 공동성명"
+      },
+      {
         "agency": "국토안보부",
-        "forecast": "이민자 보호 도시 정책을 고수하는 지방정부를 상대로 한 법적 분쟁을 확대하고, 강력 범죄 전력 불법 이민자에 대한 강제 송환과 체포 작전을 더욱 강화할 가능성이 있습니다.",
-        "basis": "미 국토안보부(DHS)와 법무부(DOJ)가 텍사스주 휴스턴의 이민자 보호 도시 정치인들을 상대로 ICE(미국 이민국)와의 협력을 금지하는 행정명령과 관련해 소송을 제기한다고 발표"
+        "forecast": "흉악범죄 혐의 불법체류자 검거 성과를 강조하며 피난처 정책 적용 지역에 대한 사법적·행정적 압박 수위를 높여갈 가능성이 있다.",
+        "basis": "최악의 흉악범들: ICE, 살인범·소아성애자·폭력 가해자 검거"
       },
       {
         "agency": "재무부",
-        "forecast": "새롭게 도입되는 트럼프 개인퇴직계좌(TrumpIRA)의 세부 등록 요건을 확정하고, 금융 범죄 및 불법 자금 흐름을 차단하기 위한 핀테크·카르텔 제재를 지속 추진할 것으로 전망됩니다.",
-        "basis": "재무부, TrumpIRA.gov의 개인퇴직계좌(IRA) 제공기관 기준(안) 발표"
-      },
-      {
-        "agency": "백악관",
-        "forecast": "양자 간 상호주의 및 공정 무역을 기반으로 하는 무역 협정 체결을 여러 국가로 넓혀가는 한편, 의회 법안에 대한 거부권 행사를 통해 입법 주도권을 유지하려 할 가능성이 있습니다.",
-        "basis": "미합중국과 베트남 사회주의 공화국 간 상호적·공정·균형 무역 협정에 관한 공동성명 및 하원 법안 H.R. 185 거부권 행사"
+        "forecast": "수천억 달러에 이르는 신원 관련 의심 거래를 포착한 만큼 금융기관의 모니터링 체계와 신원 인증 기준을 강화할 가능성이 있다.",
+        "basis": "미 금융범죄단속네트워크 분석 결과, 신원 관련 의심 거래 규모 3,190억 달러에 달해"
       },
       {
         "agency": "법무부",
-        "forecast": "사이버 공격, 기술 유출, 빅테크 및 스타트업 간 '역인재영입'에 대한 반독점 조사와 기업 자금세탁 방지 감시를 한층 엄격하게 집행할 수 있습니다.",
-        "basis": "미 법무부 및 연방거래위원회, '역인재영입'의 HSR 사전신고 의무에 관한 공동 성명 발표"
+        "forecast": "연방거래위원회와 함께 역인재인수 관련 지침을 공유한 데 이어 기술 분야 기업 결합과 인재 독점 행위에 대한 심사를 엄격히 집행할 가능성이 있다.",
+        "basis": "법무부 및 연방거래위원회, 역인재인수 방식에 대한 HSR 신고 대상 여부 공동성명 발표"
       }
     ],
     "model": "gemini-3.8-flash"
@@ -544,9 +537,9 @@
     "gemini_key_present": true,
     "gemini_model": "gemini-3.8-flash",
     "gemini_translate_batches": {
-      "translate_ok": 5,
-      "translate_fail": 3
+      "translate_ok": 8,
+      "translate_fail": 0
     },
-    "last_gemini_error": "translate: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* "
+    "last_gemini_error": ""
   }
 }
