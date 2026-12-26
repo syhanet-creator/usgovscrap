@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25 01:03:03",
+  "generated_at": "2026-12-26 00:52:47",
   "period_days": 7,
   "translation_available": true,
   "agencies": [
@@ -11,6 +11,12 @@
       "list_url": "https://www.whitehouse.gov/briefing-room/statements-releases/",
       "items": [
         {
+          "title_en": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
+          "title_ko": "조지 워싱턴 장군의 델라웨어강 도하 250주년 기념 대통령 메시지",
+          "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-250th-anniversary-of-general-george-washingtons-crossing-of-the-delaware/",
+          "date": "2026-12-25"
+        },
+        {
           "title_en": "Presidential Message on Christmas",
           "title_ko": "성탄절 맞이 대통령 메시지",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
@@ -18,13 +24,13 @@
         },
         {
           "title_en": "Congressional Bill H.R. 11270 Signed into Law",
-          "title_ko": "의회 법안 H.R. 11270 서명으로 법률 제정",
+          "title_ko": "연방의회 법안 H.R. 11270 서명으로 공식 법률 제정",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/congressional-bill-h-r-11270-signed-into-law/",
           "date": "2026-12-23"
         },
         {
           "title_en": "First Lady Melania Trump Delivers A Year of Historic Firsts and Lasting Impact",
-          "title_ko": "멜라니아 트럼프 여사, 역사적 최초와 지속적 영향력을 남긴 한 해를 이끌다",
+          "title_ko": "멜라니아 트럼프 영부인, 역사적 최초 성과와 지속적 영향 남긴 한 해 이끌어",
           "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-delivers-a-year-of-historic-firsts-and-lasting-impact/",
           "date": "2026-12-21"
         },
@@ -55,27 +61,21 @@
       "items": [
         {
           "title_en": "Treasury Issues GENIUS Act Final Rule Providing Clarity for State-level Regulatory Regimes and Establishing a Transitional Safe Harbor",
-          "title_ko": "재무부, 주 차원의 규제 체계에 명확성을 부여하고 전환기적 세이프 하버를 마련하는 GENIUS 법 최종 규칙 발표",
+          "title_ko": "미 재무부, 주 단위 규제 체계 명확화 및 과도기적 세이프하버 마련을 위한 지니어스법 최종 규칙 발표",
           "url": "https://home.treasury.gov/news/press-releases/sb0721/",
           "date": "2026-12-23"
         },
         {
           "title_en": "Treasury, IRS Issue Final Rules to Protect Refundable Tax Credits from Abuse by Illegal Aliens",
-          "title_ko": "재무부, IRS가 환급 가능한 세액 공제를 불법 체류자의 남용으로부터 보호하기 위한 최종 규정을 발표",
+          "title_ko": "미 재무부·국세청, 불법 체류자의 환급형 세액공제 악용 방지 위한 최종 규칙 발표",
           "url": "https://home.treasury.gov/news/press-releases/sb0720/",
           "date": "2026-12-21"
         },
         {
           "title_en": "Treasury Takes Final Step to Begin Whistleblower Awards",
-          "title_ko": "미 재무부, 내부고발자 포상금 지급을 위한 최종 단계에 돌입",
+          "title_ko": "미 재무부, 내부고발자 포상금 지급 개시를 위한 최종 절차 착수",
           "url": "https://home.treasury.gov/news/press-releases/sb0719/",
           "date": "2026-12-21"
-        },
-        {
-          "title_en": "FinCEN Analysis Reveals $319 Billion Linked to Identity-Related Suspicious Activity",
-          "title_ko": "FinCEN 분석 결과, 신원 관련 의심스러운 활동과 연관된 금액이 3,190억 달러에 달하는 것으로 나타남",
-          "url": "https://home.treasury.gov/news/press-releases/sb0718/",
-          "date": "2026-12-18"
         }
       ],
       "note": ""
@@ -88,22 +88,22 @@
       "list_url": "https://www.war.gov/News/Releases/",
       "items": [
         {
+          "title_en": "America Divided: A Fight for Loyalty During Revolution",
+          "title_ko": "분열된 미국: 독립 혁명기 충성을 둘러싼 투쟁",
+          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4618438/america-divided-a-fight-for-loyalty-during-revolution/",
+          "date": "2026-12-25"
+        },
+        {
           "title_en": "Elves Say Santa to Incorporate Super Intelligence into Gift Delivery System",
-          "title_ko": "엘프들이 산타에게 선물 배달 시스템에 초지능을 도입하라고 말합니다.",
+          "title_ko": "요정들 \"산타, 선물 배송 시스템에 초지능 기술 도입할 것\"",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4677666/elves-say-santa-to-incorporate-super-intelligence-into-gift-delivery-system/",
           "date": "2026-12-21"
         },
         {
           "title_en": "Medal of Honor Monday: Marine Corps Gen. Raymond Gilbert Davis",
-          "title_ko": "명예 훈장 월요일: 해병대 레이먼드 길버트 데이비스(Raymond Gilbert Davis) 장군",
+          "title_ko": "명예훈장의 날: 해병대 레이먼드 길버트 데이비스 대장",
           "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4624728/medal-of-honor-monday-marine-corps-gen-raymond-gilbert-davis/",
           "date": "2026-12-21"
-        },
-        {
-          "title_en": "Transportation Challenges Complicated Revolutionary War Efforts",
-          "title_ko": "수송 문제로 인해 독립 전쟁의 전황이 복잡해짐",
-          "url": "https://www.war.gov/News/Feature-Stories/Story/Article/4617188/transportation-challenges-complicated-revolutionary-war-efforts/",
-          "date": "2026-12-18"
         }
       ],
       "note": ""
@@ -117,73 +117,73 @@
       "items": [
         {
           "title_en": "Justice Department Secures Relief from Colorado’s “Algorithmic Discrimination” Law",
-          "title_ko": "미 법무부, 콜로라도주의 '알고리즘 차별' 법으로부터 구제 조치 확보",
+          "title_ko": "미 법무부, 콜로라도주 ‘알고리즘 차별’ 법률 관련 구제 조치 확보",
           "url": "https://www.justice.gov/opa/pr/justice-department-secures-relief-colorados-algorithmic-discrimination-law",
           "date": "2026-12-23"
         },
         {
           "title_en": "Appeals Court Affirms Compensation Owed for Arlington National Cemetery Expansion",
-          "title_ko": "항소법원, 알링턴 국립묘지 확장으로 인한 보상금 지급 판결 확정",
+          "title_ko": "연방 항소법원, 알링턴 국립묘지 확장에 따른 토지 보상금 지급 판결 유지",
           "url": "https://www.justice.gov/opa/pr/appeals-court-affirms-compensation-owed-arlington-national-cemetery-expansion",
           "date": "2026-12-23"
         },
         {
           "title_en": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
-          "title_ko": "미네소타 남성, 메디케이드 주택 서비스 프로그램 사기 목적으로 340만 달러를 편취한 공모 혐의를 인정하다",
+          "title_ko": "미네소타주 남성, 340만 달러 규모 메디케이드 주거 지원 프로그램 사기 공모 혐의 인정",
           "url": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
           "date": "2026-12-22"
         },
         {
           "title_en": "Justice Department Secures $1.2M Settlement in Sexual Harassment Lawsuit Against Illinois Landlord",
-          "title_ko": "미 법무부, 일리노이주 건물주를 상대로 한 성희롱 소송에서 120만 달러의 합의금 확보",
+          "title_ko": "미 법무부, 일리노이주 임대업자 대상 성희롱 소송서 120만 달러 합의 도출",
           "url": "https://www.justice.gov/opa/pr/justice-department-secures-12m-settlement-sexual-harassment-lawsuit-against-illinois",
           "date": "2026-12-22"
         },
         {
           "title_en": "Dual Israeli and Russian National Pleads Guilty to Laundering Proceeds of Nearly $3M Virtual Currency Heist",
-          "title_ko": "이스라엘과 러시아 이중 국적자가 약 3백만 달러 상당의 가상화폐 절도 수익을 세탁한 혐의를 인정하다",
+          "title_ko": "이스라엘·러시아 이중국적자, 300만 달러 상당 가상화폐 탈취 수익 세탁 혐의 인정",
           "url": "https://www.justice.gov/opa/pr/dual-israeli-and-russian-national-pleads-guilty-laundering-proceeds-nearly-3m-virtual",
           "date": "2026-12-22"
         },
         {
           "title_en": "Justice Department Files Statement of Interest Explaining that Seed Patents Do Not Shield Anticompetitive Conduct from Antitrust Scrutiny",
-          "title_ko": "미 법무부가 종자 특허가 반경쟁적 행위를 독점금지법 심사에서 보호하지 않는다는 점을 설명하는 이해관계 진술서를 제출했습니다.",
+          "title_ko": "미 법무부, “종자 특허가 반경쟁 행위에 대한 반독점 조사를 면제하지 않는다”는 취지의 의견서 제출",
           "url": "https://www.justice.gov/opa/pr/justice-department-files-statement-interest-explaining-seed-patents-do-not-shield",
           "date": "2026-12-22"
         },
         {
           "title_en": "Department of Justice Challenges Connecticut Laws Restricting Federal Immigration Enforcement",
-          "title_ko": "연방 이민 단속을 제한하는 코네티컷주 법에 대해 법무부가 이의 제기",
+          "title_ko": "미 법무부, 연방 정부의 이민 단속 제한하는 코네티컷주 법률 제소",
           "url": "https://www.justice.gov/opa/pr/department-justice-challenges-connecticut-laws-restricting-federal-immigration-enforcement",
           "date": "2026-12-22"
         },
         {
           "title_en": "7 Defendants Charged in Human Smuggling Scheme to Transport Illegal Aliens, Including Children, in Vehicles and Trailers",
-          "title_ko": "어린이를 포함한 불법 이민자를 차량과 트레일러에 태워 운송하는 인신매매 조직에 연루된 피고인 7명 기소",
+          "title_ko": "아동 등 불법체류자 차량·트레일러 밀입국 가담 일당 7명 기소",
           "url": "https://www.justice.gov/opa/pr/7-defendants-charged-human-smuggling-scheme-transport-illegal-aliens-including-children",
           "date": "2026-12-21"
         },
         {
           "title_en": "Global Wound Care Medical Group Enters $525M Settlement to Resolve False Claims Act Allegations",
-          "title_ko": "글로벌 상처 치료 의료 그룹, 허위 청구법 위반 혐의 해결을 위해 5억 2,500만 달러의 합의금 지급",
+          "title_ko": "글로벌 상처 치료 의료 그룹, 부정청구방지법 위반 혐의 해결 위해 5억 2,500만 달러 합의",
           "url": "https://www.justice.gov/opa/pr/global-wound-care-medical-group-enters-525m-settlement-resolve-false-claims-act-allegations",
           "date": "2026-12-21"
         },
         {
           "title_en": "Philips Respironics Charged with Violating Federal Food, Drug, and Cosmetic Act and Will Pay $335M for Selling Recalled Devices",
-          "title_ko": "필립스 리스피로닉스, 연방 식품의약품화장품법 위반 혐의로 기소되어 리콜 대상 기기 판매로 3억 3,500만 달러 배상",
+          "title_ko": "필립스 레스피로닉스, 연방 식품·의약품·화장품법 위반 혐의 기소…리콜 기기 판매로 3억 3,500만 달러 납부 합의",
           "url": "https://www.justice.gov/opa/pr/philips-respironics-charged-violating-federal-food-drug-and-cosmetic-act-and-will-pay-335m",
           "date": "2026-12-21"
         },
         {
           "title_en": "Two Members of ‘ShinyHunters’ Hacking Group and Founders of BreachForums Indicted",
-          "title_ko": "'ShinyHunters' 해킹 그룹의 두 명의 회원 및 BreachForums의 설립자 기소",
+          "title_ko": "해킹 조직 ‘샤이니헌터스’ 조직원 2명 및 브리치포럼스 설립자 기소",
           "url": "https://www.justice.gov/opa/pr/two-members-shinyhunters-hacking-group-and-founders-breachforums-indicted",
           "date": "2026-12-21"
         },
         {
           "title_en": "12 Tren de Aragua Members Charged with Racketeering, Sex Trafficking, and Committing Over 25 Robberies Across the United States Following Homeland Security Task Force Investigation",
-          "title_ko": "미국 국토안보부 특별수사팀의 수사 결과, 트렌 데 아라과(Tren de Aragua) 조직원 12명이 미국 전역에서 조직적 범죄, 성매매, 25건 이상의 강도 행위를 저지른 혐의로 기소됨",
+          "title_ko": "국토안보부 합동수사단, 미 전역서 25건 이상 강도·성매매 인신매매 저지른 ‘트렌 데 아라과’ 조직원 12명 기소",
           "url": "https://www.justice.gov/opa/pr/12-tren-de-aragua-members-charged-racketeering-sex-trafficking-and-committing-over-25",
           "date": "2026-12-21"
         }
@@ -199,7 +199,7 @@
       "items": [
         {
           "title_en": "Department of the Interior Announces 2026 National Park Entrance Fee Policies to Continue Into 2027",
-          "title_ko": "미국 내무부, 2026년 국립공원 입장료 정책을 2027년에도 계속 적용한다고 발표",
+          "title_ko": "미 내무부, 2026년도 국립공원 입장료 정책 2027년까지 유지 발표",
           "url": "https://www.doi.gov/pressreleases/department-interior-announces-2026-national-park-entrance-fee-policies-continue-2027",
           "date": "2026-12-24"
         }
@@ -251,13 +251,13 @@
       "items": [
         {
           "title_en": "HUD Delivers Disaster Aid Financial Flexibility for West Virginia Residents Impacted by Natural Disasters",
-          "title_ko": "미 주택도시개발부, 자연재해 피해 웨스트버지니아 주민 위해 재난 지원 금융 유연성 조치 마련",
+          "title_ko": "미 주택도시개발부, 자연재해 피해 웨스트버지니아 주민 대상 재난 지원 금융 유연성 조치 제공",
           "url": "https://www.hud.gov/news/hud-delivers-disaster-aid-financial-flexibility-west-virginia",
           "date": ""
         },
         {
           "title_en": "Emergency Relief: President Donald J. Trump signs a Presidential Memorandum to deliver emergency price relief for American families and defeat the cost-of-living crisis",
-          "title_ko": "긴급 지원: 도널드 트럼프 대통령, 미국 가정의 긴급 물가 부담 완화 및 생계비 위기 극복을 위한 대통령 각서 서명",
+          "title_ko": "긴급 지원: 도널드 J. 트럼프 대통령, 미국 가정 긴급 물가 완화 및 생계비 위기 극복 위한 대통령 각서 서명",
           "url": "https://www.whitehouse.gov/fact-sheets/2025/01/fact-sheet-president-donald-j-trump-delivers-emergency-price-relief-for-american-families-to-defeat-the-cost-of-living-crisis/",
           "date": ""
         }
@@ -282,7 +282,7 @@
       "items": [
         {
           "title_en": "Energy Department Implements President Trump’s Executive Order to Protect America's Electric Grid from Foreign Threats",
-          "title_ko": "미 에너지부, 해외 위협으로부터 미국 전력망 보호 위한 트럼프 대통령 행정명령 이행",
+          "title_ko": "미 에너지부, 외국의 위협으로부터 미국 전력망 보호 위한 트럼프 대통령 행정명령 시행",
           "url": "https://www.energy.gov/articles/energy-department-implements-president-trumps-executive-order-protect-americas-electric",
           "date": "2026-12-23"
         }
@@ -307,63 +307,51 @@
       "items": [
         {
           "title_en": "ICE Lodges Detainer for Illegal Immigrant Admitted Under Biden Arrested for Nearly Decapitating a 17-Year-Old Girl in Michigan",
-          "title_ko": "ICE, 바이든 정부 하에 입국이 허용된 불법 이민자가 미시간주에서 17세 소녀를 거의 참수할 뻔한 혐의로 체포되자 구금 명령을 내리다",
+          "title_ko": "ICE, 미시간주서 17세 소녀 참수 미수 혐의로 체포된 바이든 행정부 시절 입국 불법 이민자에 구금 인도 요청서 발부",
           "url": "https://www.dhs.gov/news/2026/12/23/ice-lodges-detainer-illegal-immigrant-admitted-under-biden-arrested-nearly",
           "date": "2026-12-23"
         },
         {
           "title_en": "BEST OF THE BEST: ICE Officers Save Driver Suffering Medical Emergency Behind the Wheel in Mississippi",
-          "title_ko": "최고 중의 최고: 미시시피주에서 ICE 요원들이 운전 중 응급 의료 상황에 처한 운전자를 구하다",
+          "title_ko": "최고의 활약: ICE 요원들, 미시시피주서 운전 중 응급 질환 겪은 운전자 구조",
           "url": "https://www.dhs.gov/news/2026/12/23/best-best-ice-officers-save-driver-suffering-medical-emergency-behind-wheel",
           "date": "2026-12-23"
         },
         {
           "title_en": "DHS Watchdog Finds Inconsistent Vetting and Limited Follow-Up in Failed Biden-Era Afghan Parole Program, Allowing Criminals and Terrorists to Enter the Country",
-          "title_ko": "미 국토안보부(DHS) 감찰관, 바이든 정부 시절 실패한 아프간 임시 체류 허가 프로그램에서 일관성 없는 심사와 제한적인 후속 조치로 인해 범죄자와 테러리스트가 미국에 입국할 수 있었다고 밝혀",
+          "title_ko": "국토안보부 감찰관실, 바이든 행정부 아프간 가석방 프로그램 부실 심사 및 사후 관리 미흡으로 범죄자·테러범 입국 허용 지적",
           "url": "https://www.dhs.gov/news/2026/12/23/dhs-watchdog-finds-inconsistent-vetting-and-limited-follow-failed-biden-era-afghan",
           "date": "2026-12-23"
         },
         {
           "title_en": "As Uyghur Forced Labor Prevention Act Turns Five, DHS Fighting Harder Than Ever Against Forced Labor in New Era of Implementation",
-          "title_ko": "위구르 강제 노동 방지법 제정 5주년을 맞아, 국토안보부(DHS)가 새로운 시행 시대를 맞아 그 어느 때보다 강도 높게 강제 노동에 맞서 싸우고 있습니다.",
+          "title_ko": "위구르 강제노동 방지법 시행 5주년, 국토안보부 새로운 집행 국면 맞아 강제노동 척결 총력",
           "url": "https://www.dhs.gov/news/2026/12/23/uyghur-forced-labor-prevention-act-turns-five-dhs-fighting-harder-ever-against",
           "date": "2026-12-23"
         },
         {
           "title_en": "WORST OF THE WORST: ICE Arrests Murderers, Pedophiles, and Drug Dealers",
-          "title_ko": "최악 중의 최악: ICE가 살인범, 소아성애자, 마약상을 체포하다",
+          "title_ko": "최악의 흉악범 척결: ICE, 살인범·소아성애자·마약 사범 대거 검거",
           "url": "https://www.dhs.gov/news/2026/12/23/worst-worst-ice-arrests-murderers-pedophiles-and-drug-dealers",
           "date": "2026-12-23"
         },
         {
           "title_en": "WORST OF THE WORST: ICE Arrests Pedophiles, Violent and Domestic Assailants, and Other Public Safety Threats",
-          "title_ko": "최악 중의 최악: ICE가 소아성애자, 폭력 및 가정폭력 가해자, 기타 공공 안전 위협자를 체포",
+          "title_ko": "최악의 흉악범 척결: ICE, 소아성애자·강력 폭력범·가정폭력범 등 공공안전 위협 사범 검거",
           "url": "https://www.dhs.gov/news/2026/12/22/worst-worst-ice-arrests-pedophiles-violent-and-domestic-assailants-and-other-public",
           "date": "2026-12-22"
         },
         {
           "title_en": "WORST OF THE WORST: Over the Weekend, ICE Arrests Murderers, Pedophiles, Sexual Assailants, and Other Public Safety Threats",
-          "title_ko": "최악 중의 최악: 주말 동안 이민국(ICE)이 살인범, 소아성애자, 성폭행범 및 기타 공공 안전 위협자를 체포했습니다.",
+          "title_ko": "최악의 흉악범 척결: ICE, 주말 동안 살인범·소아성애자·성폭행범 등 공공안전 위협 사범 검거",
           "url": "https://www.dhs.gov/news/2026/12/21/worst-worst-over-weekend-ice-arrests-murderers-pedophiles-sexual-assailants-and",
           "date": "2026-12-21"
         },
         {
           "title_en": "ICYMI: Angel Mom Cheryl Minter’s Daily Wire Op-Ed on Illegal Alien Crime in Fairfax County, Virginia",
-          "title_ko": "놓치셨다면: 버지니아주 페어팩스 카운티의 불법 이민자 범죄에 대한 엔젤맘 셰릴 민터(Cheryl Minter)의 Daily Wire 기고문",
+          "title_ko": "다시 보기: 버지니아주 페어팩스 카운티의 불법 이민자 범죄에 관한 '엔젤 맘' 셰릴 민터의 데일리 와이어 기고문",
           "url": "https://www.dhs.gov/news/2026/12/21/icymi-angel-mom-cheryl-minters-daily-wire-op-ed-illegal-alien-crime-fairfax-county",
           "date": "2026-12-21"
-        },
-        {
-          "title_en": "ICE Arrests Violent Agitator Who Kicked ICE Officer in the Head During Legal Arrest",
-          "title_ko": "ICE, 합법적인 체포 과정에서 ICE 요원의 머리를 발로 찬 폭력적인 선동가를 체포",
-          "url": "https://www.dhs.gov/news/2026/12/18/ice-arrests-violent-agitator-who-kicked-ice-officer-head-during-legal-arrest",
-          "date": "2026-12-18"
-        },
-        {
-          "title_en": "Angel Family Advent: Christmas for Dalilah Coleman After Being Permanently Injured by an Illegal Alien Truck Driver",
-          "title_ko": "천사 가족의 대림절: 불법 이민자 트럭 운전사에게 심각한 부상을 입은 댈릴라 콜먼(Dalilah Coleman)의 크리스마스",
-          "url": "https://www.dhs.gov/news/2026/12/18/angel-family-advent-christmas-dalilah-coleman-after-being-permanently-injured",
-          "date": "2026-12-18"
         }
       ],
       "note": ""
@@ -377,37 +365,37 @@
       "items": [
         {
           "title_en": "Connected Care / Telehealth Saginaw Lobby Event",
-          "title_ko": "Connected Care / 텔레헬스 새기노 로비 이벤트",
+          "title_ko": "새기노 커넥티드 케어 및 원격의료 로비 행사 안내",
           "url": "https://discover.va.gov/events/connected-care-telehealth-saginaw-lobby-event/",
           "date": "2027-01-12"
         },
         {
           "title_en": "Bear Canyon Senior Center Veterans Outreach Event",
-          "title_ko": "베어 캐니언 시니어 센터 재향군인 지원 행사",
+          "title_ko": "베어캐니언 시니어 센터 참전용사 지원 행사 개최",
           "url": "https://discover.va.gov/events/bear-canyon-senior-center-veterans-outreach-event/",
           "date": "2027-01-07"
         },
         {
           "title_en": "Women Veteran Town Hall",
-          "title_ko": "여성 재향군인 타운홀 미팅",
+          "title_ko": "여성 참전용사를 위한 타운홀 미팅 개최",
           "url": "https://discover.va.gov/events/women-veteran-town-hall-3/",
           "date": "2027-01-07"
         },
         {
           "title_en": "Bosque Farms Community Center Veteran Outreach",
-          "title_ko": "보스케팜스 커뮤니티 센터 재향군인 지원 프로그램",
+          "title_ko": "보스케팜스 커뮤니티 센터 참전용사 지원 행사",
           "url": "https://discover.va.gov/events/bosque-farms-community-center-veteran-outreach-7/",
           "date": "2027-01-06"
         },
         {
           "title_en": "Veteran Connect Sharp Park Library Pacifica",
-          "title_ko": "베테랑 커넥트 샤프 파크 도서관 파시피카",
+          "title_ko": "퍼시피카 샤프파크 도서관 참전용사 지원 프로그램 '베테랑 커넥트'",
           "url": "https://discover.va.gov/events/veteran-connect-sharp-park-library-pacifica-2/",
           "date": "2027-01-05"
         },
         {
           "title_en": "Join the VA for the Annual Coney Island Polar Bear Plunge!",
-          "title_ko": "VA와 함께 매년 열리는 코니 아일랜드 북극곰 수영(Coney Island Polar Bear Plunge)에 참여하세요!",
+          "title_ko": "보훈부와 함께하는 연례 코니아일랜드 북극곰 입수 행사에 참여하세요!",
           "url": "https://discover.va.gov/events/join-the-va-for-the-annual-coney-island-polar-bear-plunge/",
           "date": "2027-01-01"
         }
@@ -424,13 +412,69 @@
       "note": "자동 접속 차단(봇 감지)으로 목록 페이지 링크만 제공합니다."
     }
   ],
+  "ai_summary": {
+    "headline": "연말을 맞은 미 연방정부는 불법 이민 단속 및 전력망 안보를 강화하는 한편, 세제 규정 정비와 취약계층·참전용사 지원 등 주요 행정 조치를 다각도로 발표했다.",
+    "top_news": [
+      {
+        "title": "연방 정부 이민 단속 제한 법률에 대한 법무부의 제소",
+        "detail": "미 법무부는 연방 정부의 이민 단속을 제한하는 코네티컷주의 법률을 상대로 소송을 제기했다. 이는 주 정부의 이민 관련 규제에 대응해 연방 법 집행 권한을 관철하려는 조치로 풀이된다.",
+        "agencies": [
+          "법무부"
+        ]
+      },
+      {
+        "title": "외국 위협 대비 전력망 보호 행정명령 시행",
+        "detail": "미 에너지부는 외국의 잠재적 위협으로부터 미국 내 핵심 전력망을 보호하기 위한 대통령 행정명령의 본격적인 시행에 착수했다.",
+        "agencies": [
+          "에너지부"
+        ]
+      },
+      {
+        "title": "불법 체류자 대상 환급형 세액공제 악용 방지 최종 규칙 발표",
+        "detail": "미 재무부와 국세청은 불법 체류자가 환급형 세액공제 제도를 악용하는 사례를 방지하기 위한 최종 규칙을 확정해 발표했다.",
+        "agencies": [
+          "재무부"
+        ]
+      },
+      {
+        "title": "위구르 강제노동 방지법 집행 강화 선언",
+        "detail": "국토안보부는 위구르 강제노동 방지법 시행 5주년을 맞아 강제노동 연루 물품의 유입을 근절하기 위한 새로운 집행 국면에 돌입했다고 밝혔다.",
+        "agencies": [
+          "국토안보부"
+        ]
+      }
+    ],
+    "outlook": [
+      {
+        "agency": "국토안보부",
+        "forecast": "이민세관단속국(ICE) 중심의 강력 범죄 연루 불법 체류자 단속과 강제노동 관련 공급망 규제 집행 수위를 지속적으로 높여갈 가능성이 있다.",
+        "basis": "최악의 흉악범 척결 검거 및 위구르 강제노동 방지법 새로운 집행 국면 돌입"
+      },
+      {
+        "agency": "법무부",
+        "forecast": "연방 이민 단속을 제한하는 지방자치단체 규제에 법적 대응을 이어가고, 기업의 불공정 거래와 사기 행위에 대한 수사 및 합의 압박을 지속할 가능성이 있다.",
+        "basis": "코네티컷주 법률 제소 및 부정청구방지법·독점금지 관련 의견서 제출"
+      },
+      {
+        "agency": "재무부",
+        "forecast": "새 규제 지침 안착을 유도하는 한편, 탈세 제보 활성화를 위한 내부고발자 보상 제도를 조속히 본격 가동할 가능성이 있다.",
+        "basis": "지니어스법 최종 규칙 발표 및 내부고발자 포상금 지급 개시 절차 착수"
+      },
+      {
+        "agency": "보훈부",
+        "forecast": "새해 초부터 여성 참전용사 타운홀 미팅과 지역 도서관·커뮤니티 센터 연계 프로그램을 통해 현장 중심의 보훈 복지 접점을 넓혀갈 가능성이 있다.",
+        "basis": "1월 초순 집중된 커뮤니티 센터 행사 및 원격의료·여성 참전용사 타운홀 안내"
+      }
+    ],
+    "model": "gemini-3.8-flash"
+  },
   "debug": {
     "gemini_key_present": true,
     "gemini_model": "gemini-3.8-flash",
     "gemini_translate_batches": {
-      "translate_ok": 3,
-      "translate_fail": 6
+      "translate_ok": 9,
+      "translate_fail": 0
     },
-    "last_gemini_error": "summary: HTTP 429: {\n  \"error\": {\n    \"code\": 429,\n    \"message\": \"You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.google.com/docs/rate-limits. To monitor your current usage, head to: https://aistudio.google.com/rate-limit. \\n* "
+    "last_gemini_error": ""
   }
 }
